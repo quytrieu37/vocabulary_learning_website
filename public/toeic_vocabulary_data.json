@@ -1,0 +1,6002 @@
+[
+  {
+    "id": 1,
+    "word": "ability (n)",
+    "definition": "năng lực, khả năng",
+    "transcription": "/əˈbɪl.ə.t̬i/"
+  },
+  {
+    "id": 2,
+    "word": "abroad (adv)",
+    "definition": "ở nước ngoài",
+    "transcription": "/əˈbrɑːd/"
+  },
+  {
+    "id": 3,
+    "word": "accept (v)",
+    "definition": "chấp nhận, chấp thuận",
+    "transcription": "/əkˈsept/"
+  },
+  {
+    "id": 4,
+    "word": "access (n, v)",
+    "definition": "quyền truy cập, sự tiếp cận; truy cập",
+    "transcription": "/ˈæk.ses/"
+  },
+  {
+    "id": 5,
+    "word": "accessible (adj)",
+    "definition": "khả năng tiếp cận được",
+    "transcription": "/əkˈses.ə.bəl/"
+  },
+  {
+    "id": 6,
+    "word": "accident (n)",
+    "definition": "tai nạn, sự tình cờ",
+    "transcription": "/ˈæk.sə.dənt/"
+  },
+  {
+    "id": 7,
+    "word": "accommodate (v)",
+    "definition": "dàn xếp, hỗ trợ",
+    "transcription": "/əˈkɑː.mə.deɪt/"
+  },
+  {
+    "id": 8,
+    "word": "accommodation (n)",
+    "definition": "chỗ ở, nơi ở; sự điều tiết, hòa giải",
+    "transcription": "/əˌkɑː.məˈdeɪ.ʃən/"
+  },
+  {
+    "id": 9,
+    "word": "accomplish (v)",
+    "definition": "hoàn thành, thực hiện",
+    "transcription": "/əˈkɑːm.plɪʃ/"
+  },
+  {
+    "id": 10,
+    "word": "according (to) (prep)",
+    "definition": "theo như, dựa vào",
+    "transcription": "/əˈkɔːr.dɪŋ ˌtuː/"
+  },
+  {
+    "id": 11,
+    "word": "accordingly (adv)",
+    "definition": "theo đó, vì vậy",
+    "transcription": "/əˈkɔːr.dɪŋ.li/"
+  },
+  {
+    "id": 12,
+    "word": "accounting (n)",
+    "definition": "sự tính toán, thanh toán",
+    "transcription": "/əˈkaʊn.t̬ɪŋ/"
+  },
+  {
+    "id": 13,
+    "word": "accurate (adj)",
+    "definition": "đúng đắn, chính xác",
+    "transcription": "/ˈæk.jɚ.ət/"
+  },
+  {
+    "id": 14,
+    "word": "achieve (v)",
+    "definition": "đạt được, giành được",
+    "transcription": "/əˈtʃiːv/"
+  },
+  {
+    "id": 15,
+    "word": "acquire (v)",
+    "definition": "thu nạp được, giành được",
+    "transcription": "/əˈkwaɪɚ/"
+  },
+  {
+    "id": 16,
+    "word": "act (n, v)",
+    "definition": "hành động; thực hiện",
+    "transcription": "/ækt/"
+  },
+  {
+    "id": 17,
+    "word": "actually (adv)",
+    "definition": "thực sự, trên thực tế",
+    "transcription": "/ˈæk.tʃu.ə.li/"
+  },
+  {
+    "id": 18,
+    "word": "adapt (v)",
+    "definition": "thích nghi, thích ứng",
+    "transcription": "/əˈdæpt/"
+  },
+  {
+    "id": 19,
+    "word": "adapter (n)",
+    "definition": "thiết bị chuyển đổi, người điều chỉnh tác phẩm (để phù hợp hơn)",
+    "transcription": "/əˈdæp.tɚ/"
+  },
+  {
+    "id": 20,
+    "word": "additional (adj)",
+    "definition": "thêm vào, phụ thêm",
+    "transcription": "/əˈdɪʃ.ən.əl/"
+  },
+  {
+    "id": 21,
+    "word": "adjust (v)",
+    "definition": "điều chỉnh",
+    "transcription": "/əˈdʒʌst/"
+  },
+  {
+    "id": 22,
+    "word": "adjustment (n)",
+    "definition": "sự điều chỉnh, sự thay đổi",
+    "transcription": "/əˈdʒʌst.mənt/"
+  },
+  {
+    "id": 23,
+    "word": "administration (n)",
+    "definition": "sự quản lý, quản trị",
+    "transcription": "/ədˌmɪn.əˈstreɪ.ʃən/"
+  },
+  {
+    "id": 24,
+    "word": "admire (v)",
+    "definition": "ngưỡng mộ, thán phục",
+    "transcription": "/ədˈmaɪr/"
+  },
+  {
+    "id": 25,
+    "word": "admit (v)",
+    "definition": "thừa nhận; tiếp nhận",
+    "transcription": "/ədˈmɪt/"
+  },
+  {
+    "id": 26,
+    "word": "admittance (n)",
+    "definition": "sự thu nạp, đón nhận",
+    "transcription": "/ədˈmɪt̬.əns/"
+  },
+  {
+    "id": 27,
+    "word": "adopt (v)",
+    "definition": "nhân nuôi",
+    "transcription": "/əˈdɑːpt/"
+  },
+  {
+    "id": 29,
+    "word": "advance (n, v)",
+    "definition": "sự tiến lên; tiến lên phía trước",
+    "transcription": "/ədˈvæns/"
+  },
+  {
+    "id": 30,
+    "word": "advanced (adj)",
+    "definition": "tiến bộ, cấp tiến",
+    "transcription": "/ədˈvænst/"
+  },
+  {
+    "id": 31,
+    "word": "advantage (n)",
+    "definition": "lợi thế",
+    "transcription": "/ədˈvæn.t̬ɪdʒ/"
+  },
+  {
+    "id": 32,
+    "word": "advantageous (adj)",
+    "definition": "có lợi, thuận lợi",
+    "transcription": "/ˌæd.vænˈteɪ.dʒəs/"
+  },
+  {
+    "id": 33,
+    "word": "advertise (v)",
+    "definition": "quảng cáo, thông báo",
+    "transcription": "/ˈæd.vɚ.taɪz/"
+  },
+  {
+    "id": 34,
+    "word": "advertisement (n)",
+    "definition": "bản tin quảng cáo",
+    "transcription": "/æd.vɝːˈtaɪz.mənt/"
+  },
+  {
+    "id": 35,
+    "word": "advice (n)",
+    "definition": "lời khuyên, lời chỉ bảo",
+    "transcription": "/ədˈvaɪs/"
+  },
+  {
+    "id": 36,
+    "word": "advise (v)",
+    "definition": "đưa ra lời khuyên",
+    "transcription": "/ədˈvaɪz/"
+  },
+  {
+    "id": 37,
+    "word": "affect (v)",
+    "definition": "ảnh hưởng, tác động",
+    "transcription": "/əˈfekt/"
+  },
+  {
+    "id": 38,
+    "word": "afford (v)",
+    "definition": "có khả năng, đủ điều kiện; ban phát, cấp phát",
+    "transcription": "/əˈfɔːrd/"
+  },
+  {
+    "id": 39,
+    "word": "affordable (adj)",
+    "definition": "có khả năng chi trả, vừa túi tiền",
+    "transcription": "/əˈfɔːr.də.bəl/"
+  },
+  {
+    "id": 40,
+    "word": "agency (n)",
+    "definition": "đại lý, bên môi giới trung gian",
+    "transcription": "/ˈeɪ.dʒən.si/"
+  },
+  {
+    "id": 41,
+    "word": "agenda (n)",
+    "definition": "chương trình nghị sự, kế hoạch chương trình",
+    "transcription": "/əˈdʒen.də/"
+  },
+  {
+    "id": 42,
+    "word": "agree (v)",
+    "definition": "đồng ý, tán thành",
+    "transcription": "/əˈɡriː/"
+  },
+  {
+    "id": 43,
+    "word": "agreeable (adj)",
+    "definition": "dễ chịu; thích hợp với",
+    "transcription": "/əˈɡriː.ə.bəl/"
+  },
+  {
+    "id": 44,
+    "word": "agreement (n)",
+    "definition": "hợp đồng, giao kèo",
+    "transcription": "/əˈɡriː.mənt/"
+  },
+  {
+    "id": 45,
+    "word": "agricultural (adj)",
+    "definition": "(thuộc) nông nghiệp",
+    "transcription": "/ˌæɡ.rəˈkʌl.tʃɚ.əl/"
+  },
+  {
+    "id": 46,
+    "word": "aid (n, v)",
+    "definition": "sự giúp đỡ; cứu trợ, viện trợ",
+    "transcription": "/eɪd/"
+  },
+  {
+    "id": 47,
+    "word": "aim (n, v)",
+    "definition": "mục tiêu; nhắm đến, hướng đến",
+    "transcription": "/eɪm/"
+  },
+  {
+    "id": 48,
+    "word": "airline (n)",
+    "definition": "công ty hàng không",
+    "transcription": "/ˈer.laɪn/"
+  },
+  {
+    "id": 49,
+    "word": "aisle (n)",
+    "definition": "gian hàng, lối đi giữa các dãy ghế",
+    "transcription": "/aɪl/"
+  },
+  {
+    "id": 50,
+    "word": "alarm (n)",
+    "definition": "sự báo động; báo động",
+    "transcription": "/əˈlɑːrm/"
+  },
+  {
+    "id": 51,
+    "word": "allow (v)",
+    "definition": "cho phép, để cho",
+    "transcription": "/əˈlaʊ/"
+  },
+  {
+    "id": 52,
+    "word": "alternative (adj)",
+    "definition": "xen kẽ, luân phiên",
+    "transcription": "/ɑːlˈtɝː.nə.t̬ɪv/"
+  },
+  {
+    "id": 53,
+    "word": "ambitious (adj)",
+    "definition": "tham vọng",
+    "transcription": "/æmˈbɪʃ.əs/"
+  },
+  {
+    "id": 54,
+    "word": "amend (v)",
+    "definition": "sửa chữa, cải tạo",
+    "transcription": "/əˈmend/"
+  },
+  {
+    "id": 55,
+    "word": "amount (n, v)",
+    "definition": "số lượng; cộng dồn lên tới",
+    "transcription": "/əˈmaʊnt/"
+  },
+  {
+    "id": 56,
+    "word": "amusing (adj)",
+    "definition": "vui, có tính hài hước",
+    "transcription": "/əˈmjuː.zɪŋ/"
+  },
+  {
+    "id": 57,
+    "word": "analysis (n)",
+    "definition": "sự phân tích, bản phân tích",
+    "transcription": "/əˈnæl.ə.sɪs/"
+  },
+  {
+    "id": 58,
+    "word": "analyze (v)",
+    "definition": "phân tích",
+    "transcription": "/ˈæn.əl.aɪz/"
+  },
+  {
+    "id": 59,
+    "word": "annual (adj)",
+    "definition": "hằng năm",
+    "transcription": "/ˈæn.ju.əl/"
+  },
+  {
+    "id": 60,
+    "word": "anticipate (v)",
+    "definition": "phỏng đoán, dự đoán",
+    "transcription": "/ænˈtɪs.ə.peɪt/"
+  },
+  {
+    "id": 61,
+    "word": "anxious (adj)",
+    "definition": "bồn chồn, lo lắng",
+    "transcription": "/ˈæŋk.ʃəs/"
+  },
+  {
+    "id": 62,
+    "word": "apologize (v)",
+    "definition": "xin lỗi",
+    "transcription": "/əˈpɑː.lə.dʒaɪz/"
+  },
+  {
+    "id": 63,
+    "word": "appeal (n, v)",
+    "definition": "lời thỉnh cầu, sức lôi cuốn; kêu gọi, hấp dẫn",
+    "transcription": "/əˈpiːl/"
+  },
+  {
+    "id": 64,
+    "word": "appetizer (n)",
+    "definition": "món khai vị",
+    "transcription": "/ˈæp.ə.taɪ.zɚ/"
+  },
+  {
+    "id": 65,
+    "word": "appliance (n)",
+    "definition": "thiết bị, dụng cụ",
+    "transcription": "/əˈplaɪ.əns/"
+  },
+  {
+    "id": 66,
+    "word": "applicant (n)",
+    "definition": "người ứng tuyển, nguyên cáo",
+    "transcription": "/ˈæp.lə.kənt/"
+  },
+  {
+    "id": 67,
+    "word": "application (n)",
+    "definition": "ứng dụng, sự áp dụng",
+    "transcription": "/ˌæp.ləˈkeɪ.ʃən/"
+  },
+  {
+    "id": 68,
+    "word": "apply (v)",
+    "definition": "áp dụng, ứng tuyển",
+    "transcription": "/əˈplaɪ/"
+  },
+  {
+    "id": 69,
+    "word": "appoint (v)",
+    "definition": "bổ nhiệm, chỉ định",
+    "transcription": "/əˈpɔɪnt/"
+  },
+  {
+    "id": 70,
+    "word": "appointment (n)",
+    "definition": "sự bổ nhiệm, cuộc hẹn gặp",
+    "transcription": "/əˈpɔɪnt.mənt/"
+  },
+  {
+    "id": 71,
+    "word": "appreciable (adj)",
+    "definition": "đáng kể",
+    "transcription": "/əˈpriː.ʃə.bəl/"
+  },
+  {
+    "id": 72,
+    "word": "appreciate (v)",
+    "definition": "đánh giá cao, cảm kích",
+    "transcription": "/əˈpriː.ʃi.eɪt/"
+  },
+  {
+    "id": 73,
+    "word": "appreciation (n)",
+    "definition": "sự đánh giá cao, sự cảm kích",
+    "transcription": "/əˌpriː.ʃiˈeɪ.ʃən/"
+  },
+  {
+    "id": 74,
+    "word": "appreciative of (adj)",
+    "definition": "đánh giá cao, ghi nhận",
+    "transcription": "/əˈpriː.ʃə.t̬ɪv/"
+  },
+  {
+    "id": 75,
+    "word": "apprentice (n)",
+    "definition": "người học việc",
+    "transcription": "/əˈpren.t̬ɪs/"
+  },
+  {
+    "id": 76,
+    "word": "approve (v)",
+    "definition": "tán thành, phê chuẩn",
+    "transcription": "/əˈpruːv/"
+  },
+  {
+    "id": 77,
+    "word": "approximate (adj)",
+    "definition": "xấp xỉ, gần đúng",
+    "transcription": "/əˈprɑːk.sə.mət/"
+  },
+  {
+    "id": 78,
+    "word": "arbitrate (v)",
+    "definition": "phân xử, làm trọng tài",
+    "transcription": "/ˈɑːr.bə.treɪt/"
+  },
+  {
+    "id": 79,
+    "word": "area (n)",
+    "definition": "khu vực, lĩnh vực, diện tích",
+    "transcription": "/ˈer.i.ə/"
+  },
+  {
+    "id": 80,
+    "word": "argue (v)",
+    "definition": "tranh cãi, tranh luận",
+    "transcription": "/ˈɑːrɡ.juː/"
+  },
+  {
+    "id": 81,
+    "word": "argument (n)",
+    "definition": "cuộc tranh luận",
+    "transcription": "/ˈɑːrɡ.jə.mənt/"
+  },
+  {
+    "id": 82,
+    "word": "arrange (v)",
+    "definition": "dàn xếp, sắp đặt",
+    "transcription": "/əˈreɪndʒ/"
+  },
+  {
+    "id": 83,
+    "word": "arrangement (n)",
+    "definition": "sự sắp đặt",
+    "transcription": "/əˈreɪndʒ.mənt/"
+  },
+  {
+    "id": 84,
+    "word": "assemble (v)",
+    "definition": "lắp ráp, thu thập",
+    "transcription": "/əˈsem.bəl/"
+  },
+  {
+    "id": 85,
+    "word": "assess (v)",
+    "definition": "đánh giá, định giá",
+    "transcription": "/əˈses/"
+  },
+  {
+    "id": 86,
+    "word": "asset (n)",
+    "definition": "của cải, tài sản, vốn quý",
+    "transcription": "/ˈæs.et/"
+  },
+  {
+    "id": 87,
+    "word": "assign (v)",
+    "definition": "phân công, chia việc",
+    "transcription": "/əˈsaɪn/"
+  },
+  {
+    "id": 88,
+    "word": "assignment (n)",
+    "definition": "sự phân việc, bài tập tiểu luận",
+    "transcription": "/əˈsaɪn.mənt/"
+  },
+  {
+    "id": 89,
+    "word": "assist (v)",
+    "definition": "hỗ trợ, giúp đỡ",
+    "transcription": "/əˈsɪst/"
+  },
+  {
+    "id": 90,
+    "word": "assistance (n)",
+    "definition": "sự giúp đỡ, hỗ trợ",
+    "transcription": "/əˈsɪs.təns/"
+  },
+  {
+    "id": 91,
+    "word": "assume (v)",
+    "definition": "cho rằng, làm ra vẻ",
+    "transcription": "/əˈsuːm/"
+  },
+  {
+    "id": 92,
+    "word": "attach (v)",
+    "definition": "gán thêm, kèm thêm",
+    "transcription": "/əˈtætʃ/"
+  },
+  {
+    "id": 93,
+    "word": "attachment (n)",
+    "definition": "sự gắn thêm; phần kèm thêm",
+    "transcription": "/əˈtætʃ.mənt/"
+  },
+  {
+    "id": 94,
+    "word": "attend (v)",
+    "definition": "tham dự",
+    "transcription": "/əˈtend/"
+  },
+  {
+    "id": 95,
+    "word": "attendance (n)",
+    "definition": "sự tham gia, có mặt",
+    "transcription": "/əˈten.dəns/"
+  },
+  {
+    "id": 96,
+    "word": "attract (v)",
+    "definition": "thu hút, hấp dẫn",
+    "transcription": "/əˈtrækt/"
+  },
+  {
+    "id": 97,
+    "word": "audience (n)",
+    "definition": "khán thính giả",
+    "transcription": "/ˈɑː.di.əns/"
+  },
+  {
+    "id": 98,
+    "word": "audit (n, v)",
+    "definition": "kiểm toán",
+    "transcription": "/ˈɑː.dɪt/"
+  },
+  {
+    "id": 99,
+    "word": "authority (n)",
+    "definition": "quyền thế, nhà chức trách, chính quyền",
+    "transcription": "/əˈθɔːr.ə.t̬i/"
+  },
+  {
+    "id": 100,
+    "word": "authorize (v)",
+    "definition": "ủy quyền, cấp quyền",
+    "transcription": "/ˈɑː.θɚ.aɪz/"
+  },
+  {
+    "id": 101,
+    "word": "availability (n)",
+    "definition": "tính sẵn có",
+    "transcription": "/əˌveɪ.ləˈbɪl.ə.t̬i/"
+  },
+  {
+    "id": 102,
+    "word": "available (adj)",
+    "definition": "có sẵn để dùng",
+    "transcription": "/əˈveɪ.lə.bəl/"
+  },
+  {
+    "id": 103,
+    "word": "avoid (v)",
+    "definition": "tránh xa, ngăn ngừa",
+    "transcription": "/əˈvɔɪd/"
+  },
+  {
+    "id": 104,
+    "word": "avid (adj)",
+    "definition": "khao khát, thèm khát",
+    "transcription": "/ˈæv.ɪd/"
+  },
+  {
+    "id": 105,
+    "word": "awareness (n)",
+    "definition": "sự nhận thức, ý thức",
+    "transcription": "/əˈwer.nəs/"
+  },
+  {
+    "id": 106,
+    "word": "awkward (adj)",
+    "definition": "ngại ngùng, khó xử",
+    "transcription": "/ˈɑː.kwɚd/"
+  },
+  {
+    "id": 107,
+    "word": "background (n)",
+    "definition": "phông nền, gia cảnh, quá trình học tập",
+    "transcription": "/ˈbæk.ɡraʊnd/"
+  },
+  {
+    "id": 108,
+    "word": "backpack (n)",
+    "definition": "ba lô đeo sau lưng",
+    "transcription": "/ˈbæk.pæk/"
+  },
+  {
+    "id": 109,
+    "word": "baggage claim (n)",
+    "definition": "chỗ nhận hành lý",
+    "transcription": "/ˈbæɡ.ɪdʒ kleɪm/"
+  },
+  {
+    "id": 110,
+    "word": "balance (n)",
+    "definition": "sự cân bằng, trạng thái cân bằng",
+    "transcription": "/ˈbæl.əns/"
+  },
+  {
+    "id": 111,
+    "word": "bank (n)",
+    "definition": "ngân hàng, bãi sông",
+    "transcription": "/bæŋk/"
+  },
+  {
+    "id": 112,
+    "word": "bankrupt (n, adj)",
+    "definition": "người phá sản; vỡ nợ, phá sản",
+    "transcription": "/ˈbæŋ.krʌpt/"
+  },
+  {
+    "id": 113,
+    "word": "bar code (n)",
+    "definition": "mã vạch",
+    "transcription": "/ˈbɑːr ˌkoʊd/"
+  },
+  {
+    "id": 114,
+    "word": "bargain (n, v)",
+    "definition": "sự mặc cả, món hời; mặc cả, thương lượng",
+    "transcription": "/ˈbɑːr.ɡɪn/"
+  },
+  {
+    "id": 115,
+    "word": "beautiful (adj)",
+    "definition": "xinh đẹp, tốt đẹp",
+    "transcription": "/ˈbjuː.t̬ə.fəl/"
+  },
+  {
+    "id": 116,
+    "word": "behave (v)",
+    "definition": "hành xử, cư xử",
+    "transcription": "/bɪˈheɪv/"
+  },
+  {
+    "id": 117,
+    "word": "belongings (n)",
+    "definition": "tài sản, đồ dùng cá nhân",
+    "transcription": "/bɪˈlɑːŋ.ɪŋz/"
+  },
+  {
+    "id": 118,
+    "word": "beneficial (adj)",
+    "definition": "có ích, có lợi",
+    "transcription": "/ˌben.əˈfɪʃ.əl/"
+  },
+  {
+    "id": 119,
+    "word": "benefit (n)",
+    "definition": "ích lợi",
+    "transcription": "/ˈben.ə.fɪt/"
+  },
+  {
+    "id": 120,
+    "word": "beverage (n)",
+    "definition": "đồ uống, đồ giải khát",
+    "transcription": "/ˈbev.ɚ.ɪdʒ/"
+  },
+  {
+    "id": 121,
+    "word": "bill (n)",
+    "definition": "hóa đơn",
+    "transcription": "/bɪl/"
+  },
+  {
+    "id": 122,
+    "word": "binder (n)",
+    "definition": "bìa ôm, bìa rời",
+    "transcription": "/ˈbaɪn.dɚ/"
+  },
+  {
+    "id": 123,
+    "word": "blanket (n)",
+    "definition": "chăn, mền",
+    "transcription": "/ˈblæŋ.kɪt/"
+  },
+  {
+    "id": 124,
+    "word": "block (n, v)",
+    "definition": "khối, tảng, trướng ngại vật; làm cản trở, phong tỏa",
+    "transcription": "/blɑːk/"
+  },
+  {
+    "id": 125,
+    "word": "board (n)",
+    "definition": "tấm ván, bảng, mạn thuyền",
+    "transcription": "/bɔːrd/"
+  },
+  {
+    "id": 126,
+    "word": "boardroom (n)",
+    "definition": "phòng họp ban giám đốc",
+    "transcription": "/ˈbɔːrd.ruːm/"
+  },
+  {
+    "id": 128,
+    "word": "boast (n, v)",
+    "definition": "sự khoe khoang; khoác lác",
+    "transcription": "/boʊst/"
+  },
+  {
+    "id": 129,
+    "word": "book (n, v)",
+    "definition": "cuốn sách; đặt phòng, đặt vé",
+    "transcription": "/bʊk/"
+  },
+  {
+    "id": 130,
+    "word": "boost (v, n)",
+    "definition": "đẩy mạnh, kích thích; sự tăng lên",
+    "transcription": "/buːst/"
+  },
+  {
+    "id": 131,
+    "word": "bored (adj)",
+    "definition": "buồn chán, tẻ nhạt",
+    "transcription": "/bɔːrd/"
+  },
+  {
+    "id": 132,
+    "word": "bother (n, v)",
+    "definition": "điều gây khó chịu; làm phiền, bận tâm",
+    "transcription": "/ˈbɑː.ðɚ/"
+  },
+  {
+    "id": 133,
+    "word": "bottom line (n)",
+    "definition": "điểm mấu chốt, cốt yếu",
+    "transcription": "/ˌbɑː.t̬əm ˈlaɪn/"
+  },
+  {
+    "id": 134,
+    "word": "branch (n)",
+    "definition": "cành cây, chi nhánh",
+    "transcription": "/bræntʃ/"
+  },
+  {
+    "id": 135,
+    "word": "brand (n)",
+    "definition": "nhãn hàng, thương hiệu",
+    "transcription": "/brænd/"
+  },
+  {
+    "id": 136,
+    "word": "briefcase (n)",
+    "definition": "cặp tài liệu",
+    "transcription": "/ˈbriːf.keɪs/"
+  },
+  {
+    "id": 137,
+    "word": "briefing (n)",
+    "definition": "sự chỉ dẫn, hướng dẫn",
+    "transcription": "/ˈbriː.fɪŋ/"
+  },
+  {
+    "id": 138,
+    "word": "broadcast (n, v)",
+    "definition": "chương trình phát thanh; truyền bá, phát thanh",
+    "transcription": "/ˈbrɑːd.kæst/"
+  },
+  {
+    "id": 139,
+    "word": "broaden (v)",
+    "definition": "mở rộng, nới rộng",
+    "transcription": "/ˈbrɑː.dən/"
+  },
+  {
+    "id": 140,
+    "word": "browser (n)",
+    "definition": "trình duyệt",
+    "transcription": "/ˈbraʊ.zɚ/"
+  },
+  {
+    "id": 141,
+    "word": "brush (n, v)",
+    "definition": "lược, bàn chải; chải, quét",
+    "transcription": "/brʌʃ/"
+  },
+  {
+    "id": 142,
+    "word": "budget (n, v)",
+    "definition": "ngân sách; dự thảo ngân sách",
+    "transcription": "/ˈbʌdʒ.ɪt/"
+  },
+  {
+    "id": 143,
+    "word": "bulletin (n)",
+    "definition": "bảng thông báo, tập san",
+    "transcription": "/ˈbʊl.ə.t̬ɪn/"
+  },
+  {
+    "id": 144,
+    "word": "cabin crew (n)",
+    "definition": "đội bay, tiếp viên hàng không",
+    "transcription": "/ˈkæb.ɪn ˌkruː/"
+  },
+  {
+    "id": 145,
+    "word": "cafeteria (n)",
+    "definition": "quán ăn tự phục vụ, phòng cà phê",
+    "transcription": "/ˌkæf.əˈtɪr.i.ə/"
+  },
+  {
+    "id": 146,
+    "word": "calculate (v)",
+    "definition": "tính toán, suy tính",
+    "transcription": "/ˈkæl.kjə.leɪt/"
+  },
+  {
+    "id": 147,
+    "word": "calculation (n)",
+    "definition": "sự tính toán",
+    "transcription": "/ˌkæl.kjəˈleɪ.ʃən/"
+  },
+  {
+    "id": 148,
+    "word": "calculator (n)",
+    "definition": "máy tính bỏ túi",
+    "transcription": "/ˈkæl.kjə.leɪ.t̬ɚ/"
+  },
+  {
+    "id": 149,
+    "word": "campaign (n)",
+    "definition": "chiến dịch, cuộc vận động",
+    "transcription": "/kæmˈpeɪn/"
+  },
+  {
+    "id": 150,
+    "word": "cancel (v)",
+    "definition": "hủy bỏ, xóa",
+    "transcription": "/ˈkæn.səl/"
+  },
+  {
+    "id": 151,
+    "word": "cancellation (n)",
+    "definition": "sự xóa bỏ, bãi bỏ",
+    "transcription": "/ˌkæn.səlˈeɪ.ʃən/"
+  },
+  {
+    "id": 152,
+    "word": "candidacy (n)",
+    "definition": "sự ứng cử",
+    "transcription": "/ˈkæn.dɪ.də.si/"
+  },
+  {
+    "id": 153,
+    "word": "candidate (n)",
+    "definition": "ứng cử viên",
+    "transcription": "/ˈkæn.dɪ.dət/"
+  },
+  {
+    "id": 155,
+    "word": "capacity (n)",
+    "definition": "năng lực, sức chứa",
+    "transcription": "/kəˈpæs.ə.t̬i/"
+  },
+  {
+    "id": 156,
+    "word": "capital (n)",
+    "definition": "thủ đô, nguồn vốn, chữ viết hoa",
+    "transcription": "/ˈkæp.ə.t̬əl/"
+  },
+  {
+    "id": 157,
+    "word": "career (n)",
+    "definition": "sự nghiệp",
+    "transcription": "/kəˈrɪr/"
+  },
+  {
+    "id": 158,
+    "word": "careless (adj)",
+    "definition": "bất cẩn, cẩu thả",
+    "transcription": "/ˈker.ləs/"
+  },
+  {
+    "id": 159,
+    "word": "cash (n)",
+    "definition": "tiền mặt",
+    "transcription": "/kæʃ/"
+  },
+  {
+    "id": 160,
+    "word": "cashier (n)",
+    "definition": "nhân viên thu ngân",
+    "transcription": "/kæʃˈɪr/"
+  },
+  {
+    "id": 161,
+    "word": "cause (n, v)",
+    "definition": "nguyên nhân, lý do; gây ra",
+    "transcription": "/kɑːz/"
+  },
+  {
+    "id": 162,
+    "word": "cautious (adj)",
+    "definition": "thận trọng, cẩn thận",
+    "transcription": "/ˈkɑː.ʃəs/"
+  },
+  {
+    "id": 163,
+    "word": "celebrate (v)",
+    "definition": "kỉ niệm, tán dương",
+    "transcription": "/ˈsel.ə.breɪt/"
+  },
+  {
+    "id": 164,
+    "word": "celebration (n)",
+    "definition": "lễ kỉ niệm",
+    "transcription": "/ˌsel.əˈbreɪ.ʃən/"
+  },
+  {
+    "id": 165,
+    "word": "certificate (n)",
+    "definition": "giấy chứng nhận",
+    "transcription": "/sɚˈtɪf.ə.kət/"
+  },
+  {
+    "id": 166,
+    "word": "certification (n)",
+    "definition": "sự cấp giấy chứng nhận",
+    "transcription": "/ˌsɜ˞ː.t̬ə.fɪˈkeɪ.ʃən/"
+  },
+  {
+    "id": 167,
+    "word": "chain (n)",
+    "definition": "dây xích, chuỗi",
+    "transcription": "/tʃeɪn/"
+  },
+  {
+    "id": 168,
+    "word": "chain store (n)",
+    "definition": "cửa hàng theo chuỗi, hệ thống cửa hàng",
+    "transcription": "/ˈtʃeɪn ˌstɔːr/"
+  },
+  {
+    "id": 169,
+    "word": "chair (n)",
+    "definition": "ghế ngồi",
+    "transcription": "/tʃer/"
+  },
+  {
+    "id": 170,
+    "word": "chairperson (n)",
+    "definition": "chủ tịch",
+    "transcription": "/ˈtʃerˌpɝː.sən/"
+  },
+  {
+    "id": 171,
+    "word": "characteristic (n)",
+    "definition": "đặc điểm, tính cách",
+    "transcription": "/ˌker.ək.təˈrɪs.tɪk/"
+  },
+  {
+    "id": 172,
+    "word": "characterize (v)",
+    "definition": "biểu thị đặc điểm, mô tả đặc điểm",
+    "transcription": "/ˈker.ək.tɚ.aɪz/"
+  },
+  {
+    "id": 173,
+    "word": "charge (n, v)",
+    "definition": "chi phí, tiền công; tính giá, đòi trả",
+    "transcription": "/tʃɑːrdʒ/"
+  },
+  {
+    "id": 174,
+    "word": "charity (n)",
+    "definition": "lòng từ bi, tổ chức từ thiện",
+    "transcription": "/ˈtʃer.ə.t̬i/"
+  },
+  {
+    "id": 175,
+    "word": "cheap (adj)",
+    "definition": "rẻ tiền, xấu",
+    "transcription": "/tʃiːp/"
+  },
+  {
+    "id": 176,
+    "word": "check in (v)",
+    "definition": "đăng ký phòng, vé máy bay…",
+    "transcription": "/tʃek ɪn/"
+  },
+  {
+    "id": 177,
+    "word": "check out (v)",
+    "definition": "trả phòng, thanh toán",
+    "transcription": "/tʃek aʊt/"
+  },
+  {
+    "id": 178,
+    "word": "chef (n)",
+    "definition": "đầu bếp",
+    "transcription": "/ʃef/"
+  },
+  {
+    "id": 179,
+    "word": "circumstances (n)",
+    "definition": "hoàn cảnh, tình huống",
+    "transcription": "/ˈsɝː.kəm.stæns/"
+  },
+  {
+    "id": 180,
+    "word": "claim (n, v)",
+    "definition": "quyền đòi sở hữu; đòi hỏi, nhận",
+    "transcription": "/kleɪm/"
+  },
+  {
+    "id": 181,
+    "word": "claimant (n)",
+    "definition": "người thỉnh cầu, người đòi hỏi",
+    "transcription": "/ˈkleɪ.mənt/"
+  },
+  {
+    "id": 182,
+    "word": "classify (v)",
+    "definition": "phân loại",
+    "transcription": "/ˈklæs.ə.faɪ/"
+  },
+  {
+    "id": 183,
+    "word": "client (n)",
+    "definition": "khách hàng (của luật sư, cửa hàng…)",
+    "transcription": "/ˈklaɪ.ənt/"
+  },
+  {
+    "id": 184,
+    "word": "climate (n)",
+    "definition": "khí hậu, thời tiết",
+    "transcription": "/ˈklaɪ.mət/"
+  },
+  {
+    "id": 185,
+    "word": "commence (v)",
+    "definition": "bắt đầu, mở đầu, khởi đầu",
+    "transcription": "/kəˈmens/"
+  },
+  {
+    "id": 186,
+    "word": "commission (n)",
+    "definition": "hội đồng, ủy ban, tiền hoa hồng",
+    "transcription": "/kəˈmɪʃ.ən/"
+  },
+  {
+    "id": 187,
+    "word": "committee (n)",
+    "definition": "ủy ban",
+    "transcription": "/kəˈmɪt̬.i/"
+  },
+  {
+    "id": 188,
+    "word": "commonly (adv)",
+    "definition": "thông thường, bình thường",
+    "transcription": "/ˈkɑː.mən.li/"
+  },
+  {
+    "id": 189,
+    "word": "commute (v)",
+    "definition": "thay đổi cho nhau, di chuyển đều đặn bằng tàu, xe…",
+    "transcription": "/kəˈmjuːt/"
+  },
+  {
+    "id": 190,
+    "word": "commuter (n)",
+    "definition": "người đi lại bằng vé tháng trên tàu, xe…",
+    "transcription": "/kəˈmjuː.t̬ɚ/"
+  },
+  {
+    "id": 191,
+    "word": "company (n)",
+    "definition": "công ty, bạn bè, bằng hữu",
+    "transcription": "/ˈkʌm.pə.ni/"
+  },
+  {
+    "id": 192,
+    "word": "compare (v)",
+    "definition": "so sánh, đối chiếu",
+    "transcription": "/kəmˈper/"
+  },
+  {
+    "id": 193,
+    "word": "compatible (adj)",
+    "definition": "tương thích, phù hợp",
+    "transcription": "/kəmˈpæt̬.ə.bəl/"
+  },
+  {
+    "id": 194,
+    "word": "compensate (v)",
+    "definition": "đền bù, bồi thường",
+    "transcription": "/ˈkɑːm.pən.seɪt/"
+  },
+  {
+    "id": 195,
+    "word": "compensation (n)",
+    "definition": "sự đền bù, vật bồi thường",
+    "transcription": "/ˌkɑːm.penˈseɪ.ʃən/"
+  },
+  {
+    "id": 196,
+    "word": "competent (adj)",
+    "definition": "có khả năng, đủ trình độ",
+    "transcription": "/ˈkɑːm.pə.t̬ənt/"
+  },
+  {
+    "id": 197,
+    "word": "competitive (adj)",
+    "definition": "có tính cạnh tranh, ganh đua",
+    "transcription": "/kəmˈpet̬.ə.t̬ɪv/"
+  },
+  {
+    "id": 198,
+    "word": "competitor (n)",
+    "definition": "người cạnh tranh, đối thủ",
+    "transcription": "/kəmˈpet̬.ə.t̬ɚ/"
+  },
+  {
+    "id": 199,
+    "word": "complain (v)",
+    "definition": "kêu ca, phàn nàn, oán trách",
+    "transcription": "/kəmˈpleɪn/"
+  },
+  {
+    "id": 200,
+    "word": "complaint (n)",
+    "definition": "lời than phiền, lời phàn nàn",
+    "transcription": "/kəmˈpleɪnt/"
+  },
+  {
+    "id": 201,
+    "word": "complete (adj)",
+    "definition": "đầy đủ, hoàn thiện",
+    "transcription": "/kəmˈpliːt/"
+  },
+  {
+    "id": 202,
+    "word": "complex (n, adj)",
+    "definition": "khu phức hợp; phức tạp",
+    "transcription": "/ˈkɑːm.pleks/"
+  },
+  {
+    "id": 204,
+    "word": "complexity (n)",
+    "definition": "sự phức tạp",
+    "transcription": "/kəmˈplek.sə.t̬i/"
+  },
+  {
+    "id": 205,
+    "word": "compliment (n)",
+    "definition": "lời khen, sự ca tụng",
+    "transcription": "/ˈkɑːm.plə.mənt/"
+  },
+  {
+    "id": 206,
+    "word": "complimentary (adj)",
+    "definition": "ngợi khen, đánh giá cao",
+    "transcription": "/ˌkɑːm.pləˈmen.t̬ɚ.i/"
+  },
+  {
+    "id": 207,
+    "word": "comply (v)",
+    "definition": "tuân theo, làm theo",
+    "transcription": "/kəmˈplaɪ/"
+  },
+  {
+    "id": 208,
+    "word": "comprehensive (adj)",
+    "definition": "toàn diện, thông minh",
+    "transcription": "/ˌkɑːm.prəˈhen.sɪv/"
+  },
+  {
+    "id": 209,
+    "word": "compromise (n, v)",
+    "definition": "sự thỏa hiệp; dàn xếp, thỏa hiệp",
+    "transcription": "/ˈkɑːm.prə.maɪz/"
+  },
+  {
+    "id": 210,
+    "word": "compulsory (adj)",
+    "definition": "bắt buộc, ép buộc",
+    "transcription": "/kəmˈpʌl.sɚ.i/"
+  },
+  {
+    "id": 211,
+    "word": "concede (v)",
+    "definition": "thừa nhận",
+    "transcription": "/kənˈsiːd/"
+  },
+  {
+    "id": 212,
+    "word": "concern (n, v)",
+    "definition": "mối bận tâm, chuyện đáng lo; liên quan, dính líu tới",
+    "transcription": "/kənˈsɝːn/"
+  },
+  {
+    "id": 213,
+    "word": "conclude (v)",
+    "definition": "kết thúc, chấm dứt, kết luận",
+    "transcription": "/kənˈkluːd/"
+  },
+  {
+    "id": 214,
+    "word": "conclusion (n)",
+    "definition": "kết luận",
+    "transcription": "/kənˈkluː.ʒən/"
+  },
+  {
+    "id": 215,
+    "word": "concourse (n)",
+    "definition": "đám đông, sự tụ họp",
+    "transcription": "/ˈkɑːn.kɔːrs/"
+  },
+  {
+    "id": 216,
+    "word": "condition (n, v)",
+    "definition": "điều kiện, tình cảnh, tình trạng; là điều kiện của, tùy thuộc vào",
+    "transcription": "/kənˈdɪʃ.ən/"
+  },
+  {
+    "id": 217,
+    "word": "conduct (n, v)",
+    "definition": "hạnh kiểm, đạo đức; tiến hành, chỉ đạo",
+    "transcription": "/ˈkɑːn.dʌkt/"
+  },
+  {
+    "id": 219,
+    "word": "confirmation (n)",
+    "definition": "sự xác nhận, chứng thực",
+    "transcription": "/ˌkɑːn.fɚˈmeɪ.ʃən/"
+  },
+  {
+    "id": 220,
+    "word": "confusion (n)",
+    "definition": "sự bối rối, khó hiểu",
+    "transcription": "/kənˈfjuː.ʒən/"
+  },
+  {
+    "id": 221,
+    "word": "connect (v)",
+    "definition": "nối lại, kết nối",
+    "transcription": "/kəˈnekt/"
+  },
+  {
+    "id": 222,
+    "word": "consequence (n)",
+    "definition": "hậu quả, kết quả",
+    "transcription": "/ˈkɑːn.sə.kwəns/"
+  },
+  {
+    "id": 223,
+    "word": "considerable (adj)",
+    "definition": "đáng kể, lớn lao",
+    "transcription": "/kənˈsɪd.ɚ.ə.bəl/"
+  },
+  {
+    "id": 224,
+    "word": "consignment (n)",
+    "definition": "hoạt động gửi hàng để bán",
+    "transcription": "/kənˈsaɪn.mənt/"
+  },
+  {
+    "id": 225,
+    "word": "consistently (adv)",
+    "definition": "kiên định, trước sau như một, đồng nhất",
+    "transcription": "/kənˈsɪs.tənt.li/"
+  },
+  {
+    "id": 226,
+    "word": "constant (adj)",
+    "definition": "liên tục, liên tiếp, kiên trì",
+    "transcription": "/ˈkɑːn.stənt/"
+  },
+  {
+    "id": 227,
+    "word": "consultant (n)",
+    "definition": "tư vấn viên, cố vấn",
+    "transcription": "/kənˈsʌl.tənt/"
+  },
+  {
+    "id": 228,
+    "word": "consume (v)",
+    "definition": "sử dụng, tiêu dùng, tiêu thụ",
+    "transcription": "/kənˈsuːm/"
+  },
+  {
+    "id": 229,
+    "word": "consumer (n)",
+    "definition": "người tiêu dùng",
+    "transcription": "/kənˈsuː.mɚ/"
+  },
+  {
+    "id": 230,
+    "word": "continual (adj)",
+    "definition": "liên tục, liên miên",
+    "transcription": "/kənˈtɪn.ju.əl/"
+  },
+  {
+    "id": 231,
+    "word": "continue (v)",
+    "definition": "tiếp tục, duy trì",
+    "transcription": "/kənˈtɪn.juː/"
+  },
+  {
+    "id": 232,
+    "word": "contribute (v)",
+    "definition": "đóng góp, góp phần",
+    "transcription": "/kənˈtrɪb.juːt/"
+  },
+  {
+    "id": 233,
+    "word": "control (n, v)",
+    "definition": "sự điều khiển, cầm lái; điều khiển, chỉ huy, kiểm soát",
+    "transcription": "/kənˈtroʊl/"
+  },
+  {
+    "id": 234,
+    "word": "control panel (n)",
+    "definition": "bảng điều khiển",
+    "transcription": "/kənˈtroʊl ˌpæn.əl/"
+  },
+  {
+    "id": 235,
+    "word": "conveniently (adv)",
+    "definition": "thuận tiện, tiện lợi",
+    "transcription": "/kənˈviː.ni.ənt.li/"
+  },
+  {
+    "id": 236,
+    "word": "convince (v)",
+    "definition": "thuyết phục",
+    "transcription": "/kənˈvɪns/"
+  },
+  {
+    "id": 237,
+    "word": "corporate (n, v)",
+    "definition": "công ty, tập đoàn; (thuộc) đoàn thể",
+    "transcription": "/ˈkɔːr.pɚ.ət/"
+  },
+  {
+    "id": 238,
+    "word": "corporation (n)",
+    "definition": "đoàn thể, tập đoàn",
+    "transcription": "corporation"
+  },
+  {
+    "id": 239,
+    "word": "cost (n, v)",
+    "definition": "giá, chi phí; định giá, trả giá",
+    "transcription": "/kɑːst/"
+  },
+  {
+    "id": 240,
+    "word": "counter (n, v)",
+    "definition": "quầy hàng, quầy thu ngân; phản đối, chống lại",
+    "transcription": "/ˈkaʊn.t̬ɚ/"
+  },
+  {
+    "id": 241,
+    "word": "courier (n)",
+    "definition": "người đưa thư, đưa tin",
+    "transcription": "/ˈkʊr.i.ɚ/"
+  },
+  {
+    "id": 242,
+    "word": "cover letter (n)",
+    "definition": "thư trình bày thông tin, nguyện vọng",
+    "transcription": "/ˈkʌv.ə ˌlet.ər/"
+  },
+  {
+    "id": 243,
+    "word": "coverage (n)",
+    "definition": "mức độ bao phủ, che phủ",
+    "transcription": "/ˈkʌv.ɚ.ɪdʒ/"
+  },
+  {
+    "id": 245,
+    "word": "coworker (n)",
+    "definition": "đồng nghiệp",
+    "transcription": "/ˌkoʊˈwɝː.kɚ/"
+  },
+  {
+    "id": 246,
+    "word": "crash (n, v)",
+    "definition": "sự va đập, sụp đổ; rơi vỡ, va đập",
+    "transcription": "/kræʃ/"
+  },
+  {
+    "id": 247,
+    "word": "credentials (n)",
+    "definition": "giấy ủy nhiệm, chứng chỉ",
+    "transcription": "/krɪˈden·ʃəlz/"
+  },
+  {
+    "id": 248,
+    "word": "credit (n)",
+    "definition": "danh tiếng, tín dụng, tín chỉ",
+    "transcription": "/ˈkred.ɪt/"
+  },
+  {
+    "id": 249,
+    "word": "criterion (n)",
+    "definition": "tiêu chí đánh giá",
+    "transcription": "/kraɪˈtɪr.i.ən/"
+  },
+  {
+    "id": 250,
+    "word": "critical (adj)",
+    "definition": "phê bình, phê phán",
+    "transcription": "/ˈkrɪt̬.ɪ.kəl/"
+  },
+  {
+    "id": 252,
+    "word": "criticize (v)",
+    "definition": "phê bình, chỉ trích",
+    "transcription": "/ˈkrɪt̬.ɪ.saɪz/"
+  },
+  {
+    "id": 253,
+    "word": "crowd (n, v)",
+    "definition": "đám đông, đống; xúm lại, tụ tập",
+    "transcription": "/kraʊd/"
+  },
+  {
+    "id": 254,
+    "word": "crowded (adj)",
+    "definition": "đông đúc",
+    "transcription": "/ˈkraʊ.dɪd/"
+  },
+  {
+    "id": 256,
+    "word": "crucial (adj)",
+    "definition": "có tính quyết định, trọng yếu",
+    "transcription": "/ˈkruː.ʃəl/"
+  },
+  {
+    "id": 257,
+    "word": "cruise (n, v)",
+    "definition": "chuyến du lịch, đi chơi trên biển; đi chơi bằng tàu thủy",
+    "transcription": "/kruːz/"
+  },
+  {
+    "id": 258,
+    "word": "currency (n)",
+    "definition": "tiền tệ",
+    "transcription": "/ˈkɝː.ən.si/"
+  },
+  {
+    "id": 259,
+    "word": "current (n, adj)",
+    "definition": "dòng, luồng; hiện tại, hiện thời",
+    "transcription": "/ˈkɝː.ənt/"
+  },
+  {
+    "id": 260,
+    "word": "custom (n)",
+    "definition": "phong tục, tục lệ",
+    "transcription": "/ˈkʌs.təm/"
+  },
+  {
+    "id": 261,
+    "word": "customer (n)",
+    "definition": "khách hàng",
+    "transcription": "/ˈkʌs.tə.mɚ/"
+  },
+  {
+    "id": 262,
+    "word": "cutting edge (adj)",
+    "definition": "đột phá, vượt trội",
+    "transcription": "/ˌkʌt̬.ɪŋ ˈedʒ/"
+  },
+  {
+    "id": 263,
+    "word": "cycle (n)",
+    "definition": "chu kỳ, chu trình",
+    "transcription": "/ˈsaɪ.kəl/"
+  },
+  {
+    "id": 264,
+    "word": "daily (adj)",
+    "definition": "hằng ngày",
+    "transcription": "/ˈdeɪ.li/"
+  },
+  {
+    "id": 265,
+    "word": "damage (n)",
+    "definition": "mối gây hại; làm hại, hư hỏng",
+    "transcription": "/ˈdæm.ɪdʒ/"
+  },
+  {
+    "id": 266,
+    "word": "deadline (n)",
+    "definition": "hạn cuối, hạn hoàn thành",
+    "transcription": "/ˈded.laɪn/"
+  },
+  {
+    "id": 267,
+    "word": "deal (n, v)",
+    "definition": "thỏa thuận mua bán; giải quyết, đối phó",
+    "transcription": "/diːl/"
+  },
+  {
+    "id": 268,
+    "word": "debit (n)",
+    "definition": "món nợ; ghi nợ",
+    "transcription": "/ˈdeb.ɪt/"
+  },
+  {
+    "id": 269,
+    "word": "debt (n)",
+    "definition": "khoản nợ",
+    "transcription": "/det/"
+  },
+  {
+    "id": 270,
+    "word": "decision (n)",
+    "definition": "quyết định",
+    "transcription": "/dɪˈsɪʒ.ən/"
+  },
+  {
+    "id": 271,
+    "word": "decorate (v)",
+    "definition": "trang trí, trang hoàng",
+    "transcription": "/ˈdek.ər.eɪt/"
+  },
+  {
+    "id": 272,
+    "word": "decrease (n)",
+    "definition": "sự sụt giảm; làm giảm đi",
+    "transcription": "/ˈdiː.kriːs/"
+  },
+  {
+    "id": 273,
+    "word": "dedicate (v)",
+    "definition": "cống hiến, tận hiến",
+    "transcription": "/ˈded.ə.keɪt/"
+  },
+  {
+    "id": 274,
+    "word": "deduct (v)",
+    "definition": "khấu trừ, trừ đi",
+    "transcription": "/dɪˈdʌkt/"
+  },
+  {
+    "id": 275,
+    "word": "definite (adj)",
+    "definition": "xác định rõ, rõ ràng",
+    "transcription": "/ˈdef.ən.ət/"
+  },
+  {
+    "id": 276,
+    "word": "definitely (adv)",
+    "definition": "rõ ràng, dứt khoát, chắc chắn",
+    "transcription": "/ˈdef.ən.ət.li/"
+  },
+  {
+    "id": 277,
+    "word": "degree (n)",
+    "definition": "mức độ, trình độ, cấp bậc",
+    "transcription": "/dɪˈɡriː/"
+  },
+  {
+    "id": 279,
+    "word": "delay (n, v)",
+    "definition": "sự chậm trễ, trì hoãn; làm chậm, hoãn lại",
+    "transcription": "/dɪˈleɪ/"
+  },
+  {
+    "id": 280,
+    "word": "delighted (adj)",
+    "definition": "hài lòng, vui mừng",
+    "transcription": "/dɪˈlaɪ.t̬ɪd/"
+  },
+  {
+    "id": 281,
+    "word": "deliver (v)",
+    "definition": "phân phối, giao hàng, đem tới",
+    "transcription": "/dɪˈlɪv.ɚ/"
+  },
+  {
+    "id": 283,
+    "word": "delivery (n)",
+    "definition": "sự phân phát, giao hàng",
+    "transcription": "/dɪˈlɪv.ɚ.i/"
+  },
+  {
+    "id": 285,
+    "word": "demand (n, v)",
+    "definition": "sự đòi hỏi; yêu cầu",
+    "transcription": "/dɪˈmænd/"
+  },
+  {
+    "id": 286,
+    "word": "demanding (adj)",
+    "definition": "yêu cầu cao, đòi hỏi khắt khe",
+    "transcription": "/dɪˈmæn.dɪŋ/"
+  },
+  {
+    "id": 287,
+    "word": "demonstrate (v)",
+    "definition": "làm mẫu, giải thích",
+    "transcription": "/ˈdem.ən.streɪt/"
+  },
+  {
+    "id": 289,
+    "word": "depart (v)",
+    "definition": "rời đi",
+    "transcription": "/dɪˈpɑːrt/"
+  },
+  {
+    "id": 291,
+    "word": "department (n)",
+    "definition": "khoa, bộ",
+    "transcription": "/dɪˈpɑːrt.mənt/"
+  },
+  {
+    "id": 292,
+    "word": "depend (v)",
+    "definition": "phụ thuộc, lệ thuộc",
+    "transcription": "/dɪˈpend/"
+  },
+  {
+    "id": 293,
+    "word": "dependence (n)",
+    "definition": "sự phụ thuộc",
+    "transcription": "/dɪˈpen.dəns/"
+  },
+  {
+    "id": 294,
+    "word": "deposit (n, v)",
+    "definition": "tiền cọc; đặt cọc",
+    "transcription": "/dɪˈpɑː.zɪt/"
+  },
+  {
+    "id": 295,
+    "word": "description (n)",
+    "definition": "bản mô tả, sự mô tả",
+    "transcription": "/dɪˈskrɪp.ʃən/"
+  },
+  {
+    "id": 296,
+    "word": "designate (v)",
+    "definition": "chỉ định, bổ nhiệm",
+    "transcription": "/ˈdez.ɪɡ.neɪt/"
+  },
+  {
+    "id": 297,
+    "word": "dessert (n)",
+    "definition": "món tráng miệng",
+    "transcription": "/dɪˈzɝːt/"
+  },
+  {
+    "id": 298,
+    "word": "destination (n)",
+    "definition": "đích đến, điểm đến",
+    "transcription": "/ˌdes.təˈneɪ.ʃən/"
+  },
+  {
+    "id": 300,
+    "word": "detail (n, v)",
+    "definition": "chi tiết, tiểu tiết; trình bày chi tiết, làm rõ",
+    "transcription": "/ˈdiː.teɪl/"
+  },
+  {
+    "id": 301,
+    "word": "detailed (adj)",
+    "definition": "chi tiết, cụ thể",
+    "transcription": "/ˈdiː.teɪld/"
+  },
+  {
+    "id": 302,
+    "word": "detect (v)",
+    "definition": "dò ra, tìm ra, phát hiện",
+    "transcription": "/dɪˈtekt/"
+  },
+  {
+    "id": 303,
+    "word": "deterioration (n)",
+    "definition": "sự hư hại, xuống cấp, sa đọa",
+    "transcription": "/dɪˌtɪr.i.əˈreɪ.ʃən/"
+  },
+  {
+    "id": 304,
+    "word": "determine (v)",
+    "definition": "xác định rõ, định rõ",
+    "transcription": "/dɪˈtɝː.mɪn/"
+  },
+  {
+    "id": 306,
+    "word": "determined (adj)",
+    "definition": "quyết tâm, kiên quyết",
+    "transcription": "/dɪˈtɝː.mɪnd/"
+  },
+  {
+    "id": 307,
+    "word": "develop (v)",
+    "definition": "phát triển, tiến triển",
+    "transcription": "/dɪˈvel.əp/"
+  },
+  {
+    "id": 308,
+    "word": "developer (n)",
+    "definition": "người phát triển, lập trình viên",
+    "transcription": "/dɪˈvel.ə.pɚ/"
+  },
+  {
+    "id": 309,
+    "word": "development (n)",
+    "definition": "sự phát triển",
+    "transcription": "/dɪˈvel.əp.mənt/"
+  },
+  {
+    "id": 310,
+    "word": "device (n)",
+    "definition": "thiết bị, máy móc",
+    "transcription": "/dɪˈvaɪs/"
+  },
+  {
+    "id": 312,
+    "word": "diagnose (v)",
+    "definition": "chẩn đoán",
+    "transcription": "/ˌdaɪ.əɡˈnoʊz/"
+  },
+  {
+    "id": 313,
+    "word": "differential (adj)",
+    "definition": "khác biệt, chênh lệch",
+    "transcription": "/ˌdɪf.əˈren.ʃəl/"
+  },
+  {
+    "id": 314,
+    "word": "diligent (adj)",
+    "definition": "chăm chỉ, cần cù",
+    "transcription": "/ˈdɪl.ə.dʒənt/"
+  },
+  {
+    "id": 315,
+    "word": "director (n)",
+    "definition": "giám đốc, người điều hành, đạo diễn",
+    "transcription": "/daɪˈrek.tɚ/"
+  },
+  {
+    "id": 317,
+    "word": "disagree (v)",
+    "definition": "bất đồng, không khớp với nhau",
+    "transcription": "/ˌdɪs.əˈɡriː/"
+  },
+  {
+    "id": 318,
+    "word": "disagreement (n)",
+    "definition": "sự bất đồng, mối bất hòa, mâu thuẫn",
+    "transcription": "/ˌdɪs.əˈɡriː.mənt/"
+  },
+  {
+    "id": 319,
+    "word": "disappointing (adj)",
+    "definition": "đáng thất vọng",
+    "transcription": "/ˌdɪs.əˈpɔɪn.t̬ɪŋ/"
+  },
+  {
+    "id": 320,
+    "word": "disconnect (v)",
+    "definition": "ngắt kết nối",
+    "transcription": "/ˌdɪs.kəˈnekt/"
+  },
+  {
+    "id": 321,
+    "word": "discount (n, v)",
+    "definition": "sự giảm giá, chiết khấu; giảm giá, bớt giá",
+    "transcription": "/ˈdɪs.kaʊnt/"
+  },
+  {
+    "id": 322,
+    "word": "discrepancy (n)",
+    "definition": "khác biệt, chênh lệch, điểm không đồng nhất",
+    "transcription": "/dɪˈskrep.ən.si/"
+  },
+  {
+    "id": 323,
+    "word": "discrimination (n)",
+    "definition": "sự phân biệt đối xử",
+    "transcription": "/dɪˌskrɪm.əˈneɪ.ʃən/"
+  },
+  {
+    "id": 324,
+    "word": "discuss (v)",
+    "definition": "thảo luận, tranh luận",
+    "transcription": "/dɪˈskʌs/"
+  },
+  {
+    "id": 325,
+    "word": "discussion (n)",
+    "definition": "cuộc tranh luận, thảo luận",
+    "transcription": "/dɪˈskʌʃ.ən/"
+  },
+  {
+    "id": 326,
+    "word": "dish (n)",
+    "definition": "đĩa đựng thức ăn, món ăn",
+    "transcription": "/dɪʃ/"
+  },
+  {
+    "id": 327,
+    "word": "dismiss (v)",
+    "definition": "giải tán, thải hồi",
+    "transcription": "/dɪˈsmɪs/"
+  },
+  {
+    "id": 328,
+    "word": "dismissive (adj)",
+    "definition": "thô bạo, tùy tiện",
+    "transcription": "/dɪˈsmɪs.ɪv/"
+  },
+  {
+    "id": 329,
+    "word": "display (n, v)",
+    "definition": "sự bày biện; trưng bày, phô diễn",
+    "transcription": "/dɪˈspleɪ/"
+  },
+  {
+    "id": 330,
+    "word": "disposable (adj)",
+    "definition": "dùng một lần, sẵn có để dùng",
+    "transcription": "/dɪˈspoʊ.zə.bəl/"
+  },
+  {
+    "id": 331,
+    "word": "dispose (v)",
+    "definition": "vứt bỏ, giải quyết",
+    "transcription": "/dɪˈspoʊz/"
+  },
+  {
+    "id": 332,
+    "word": "dispute (n, v)",
+    "definition": "cuộc bàn cãi, cuộc tranh luận; tranh luận",
+    "transcription": "/dɪˈspjuːt/"
+  },
+  {
+    "id": 334,
+    "word": "disruption (n)",
+    "definition": "sự phá vỡ, đập gãy",
+    "transcription": "/dɪsˈrʌp.ʃən/"
+  },
+  {
+    "id": 335,
+    "word": "distinctive (adj)",
+    "definition": "đặc biệt, độc đáo",
+    "transcription": "/dɪˈstɪŋk.tɪv/"
+  },
+  {
+    "id": 336,
+    "word": "distinguish (v)",
+    "definition": "phân biệt, nhận ra",
+    "transcription": "/dɪˈstɪŋ.ɡwɪʃ/"
+  },
+  {
+    "id": 337,
+    "word": "distribute (v)",
+    "definition": "phân phát, phân bổ",
+    "transcription": "/dɪˈstrɪb.juːt/"
+  },
+  {
+    "id": 338,
+    "word": "distribution (n)",
+    "definition": "sự phân phát",
+    "transcription": "/ˌdɪs.trɪˈbjuː.ʃən/"
+  },
+  {
+    "id": 339,
+    "word": "dividend (n)",
+    "definition": "số bị chia",
+    "transcription": "/ˈdɪv.ə.dend/"
+  },
+  {
+    "id": 341,
+    "word": "document (n)",
+    "definition": "văn kiện, tài liệu; dẫn chứng tư liệu",
+    "transcription": "/ˈdɑː.kjə.mənt/"
+  },
+  {
+    "id": 342,
+    "word": "donate (v)",
+    "definition": "quyên góp, đóng góp",
+    "transcription": "/ˈdoʊ.neɪt/"
+  },
+  {
+    "id": 343,
+    "word": "donation (n)",
+    "definition": "sự quyên góp, sự hiến tặng",
+    "transcription": "/doʊˈneɪ.ʃən/"
+  },
+  {
+    "id": 344,
+    "word": "double (n, adj, adv)",
+    "definition": "nhân đôi, gấp dôi",
+    "transcription": "/ˈdʌb.əl/"
+  },
+  {
+    "id": 345,
+    "word": "download (v)",
+    "definition": "tải xuống",
+    "transcription": "/ˈdaʊn.loʊd/"
+  },
+  {
+    "id": 346,
+    "word": "downsize (v)",
+    "definition": "cắt giảm",
+    "transcription": "/ˈdaʊn.saɪz/"
+  },
+  {
+    "id": 347,
+    "word": "downturn (n)",
+    "definition": "sự suy sụp",
+    "transcription": "/ˈdaʊn.tɝːn/"
+  },
+  {
+    "id": 348,
+    "word": "downward (adv)",
+    "definition": "trở xuống, trở về sau",
+    "transcription": "/ˈdaʊn.wɚd/"
+  },
+  {
+    "id": 349,
+    "word": "drastically (adv)",
+    "definition": "mạnh mẽ, quyết liệt",
+    "transcription": "/ˈdræs.tɪ.kəl.i/"
+  },
+  {
+    "id": 350,
+    "word": "draw (v)",
+    "definition": "kéo, lôi, thu hút",
+    "transcription": "/drɑː/"
+  },
+  {
+    "id": 352,
+    "word": "drawer (n)",
+    "definition": "ngăn kéo",
+    "transcription": "/drɑː/"
+  },
+  {
+    "id": 353,
+    "word": "drive (n, v)",
+    "definition": "cuộc đua; lái xe",
+    "transcription": "/draɪv/"
+  },
+  {
+    "id": 354,
+    "word": "dull (adj)",
+    "definition": "chậm hiểu, đần độn",
+    "transcription": "/dʌl/"
+  },
+  {
+    "id": 356,
+    "word": "duration (n)",
+    "definition": "khoảng thời gian, thời hạn",
+    "transcription": "/djʊəˈreɪ.ʃən/"
+  },
+  {
+    "id": 357,
+    "word": "duty-free (adj, adv)",
+    "definition": "miễn thuế",
+    "transcription": "/ˌduː.t̬iˈfriː/"
+  },
+  {
+    "id": 358,
+    "word": "earn (v)",
+    "definition": "kiếm được, giành được",
+    "transcription": "/ɝːn/"
+  },
+  {
+    "id": 359,
+    "word": "earnings (n)",
+    "definition": "số tiền kiếm được",
+    "transcription": "/ˈɝː.nɪŋz/"
+  },
+  {
+    "id": 360,
+    "word": "economical (adj)",
+    "definition": "tiết kiệm, kinh tế",
+    "transcription": "/ˌiː.kəˈnɑː.mɪ.kəl/"
+  },
+  {
+    "id": 362,
+    "word": "economize (v)",
+    "definition": "tiết kiệm",
+    "transcription": "/iˈkɑː.nə.maɪz/"
+  },
+  {
+    "id": 363,
+    "word": "economy (n)",
+    "definition": "nền kinh tế",
+    "transcription": "/iˈkɑː.nə.mi/"
+  },
+  {
+    "id": 364,
+    "word": "effective (adj)",
+    "definition": "hiệu quả, có hiệu lực",
+    "transcription": "/əˈfek.tɪv/"
+  },
+  {
+    "id": 365,
+    "word": "effectively (adv)",
+    "definition": "có hiệu quả",
+    "transcription": "/əˈfek.tɪv.li/"
+  },
+  {
+    "id": 366,
+    "word": "effectiveness (n)",
+    "definition": "sự hiệu quả",
+    "transcription": "/əˈfek.tɪv.nəs/"
+  },
+  {
+    "id": 367,
+    "word": "efficiency (n)",
+    "definition": "năng lực, hiệu suất, năng suất",
+    "transcription": "/ɪˈfɪʃ.ən.si/"
+  },
+  {
+    "id": 368,
+    "word": "efficient (adj)",
+    "definition": "năng suất cao, hiệu suất tốt",
+    "transcription": "/ɪˈfɪʃ.ənt/"
+  },
+  {
+    "id": 369,
+    "word": "efficiently (adv)",
+    "definition": "có hiệu nghiệm",
+    "transcription": "/ɪˈfɪʃ.ənt.li/"
+  },
+  {
+    "id": 370,
+    "word": "elderly (adj)",
+    "definition": "có tuổi, lớn tuổi",
+    "transcription": "/ˈel.dɚ.li/"
+  },
+  {
+    "id": 371,
+    "word": "elevator (n)",
+    "definition": "thang máy, máy nâng",
+    "transcription": "/ˈel.ə.veɪ.t̬ɚ/"
+  },
+  {
+    "id": 372,
+    "word": "embark (v)",
+    "definition": "bắt đầu, lên đường, dấn thân vào",
+    "transcription": "/ɪmˈbɑːrk/"
+  },
+  {
+    "id": 373,
+    "word": "emergency (n)",
+    "definition": "trường hợp khẩn cấp",
+    "transcription": "/ɪˈmɝː.dʒən.si/"
+  },
+  {
+    "id": 374,
+    "word": "emphasize (v)",
+    "definition": "nhấn mạnh",
+    "transcription": "/ˈem.fə.saɪz/"
+  },
+  {
+    "id": 375,
+    "word": "employer (n)",
+    "definition": "người làm chủ, người sử dụng lao động",
+    "transcription": "/ɪmˈplɔɪ.ɚ/"
+  },
+  {
+    "id": 376,
+    "word": "employment (n)",
+    "definition": "việc làm, sự thuê người làm",
+    "transcription": "/ɪmˈplɔɪ.mənt/"
+  },
+  {
+    "id": 377,
+    "word": "enable (v)",
+    "definition": "cho phép, làm cho có khả năng làm gì đó",
+    "transcription": "/ɪˈneɪ.bəl/"
+  },
+  {
+    "id": 378,
+    "word": "enclose (v)",
+    "definition": "vây quanh, rào quanh, gửi kèm",
+    "transcription": "/ɪnˈkloʊz/"
+  },
+  {
+    "id": 379,
+    "word": "encourage (v)",
+    "definition": "động viên, cổ vũ",
+    "transcription": "/ɪnˈkɝː.ɪdʒ/"
+  },
+  {
+    "id": 380,
+    "word": "endure (v)",
+    "definition": "chịu đựng, cam chịu",
+    "transcription": "/ɪnˈdʊr/"
+  },
+  {
+    "id": 381,
+    "word": "engineer (n)",
+    "definition": "kỹ sư",
+    "transcription": "/ˌen.dʒɪˈnɪr/"
+  },
+  {
+    "id": 382,
+    "word": "engineering (n)",
+    "definition": "công việc kỹ sư",
+    "transcription": "/ˌen.dʒɪˈnɪr.ɪŋ/"
+  },
+  {
+    "id": 383,
+    "word": "enhance (v)",
+    "definition": "làm tăng thêm, đề cao, đẩy mạnh",
+    "transcription": "/ɪnˈhæns/"
+  },
+  {
+    "id": 384,
+    "word": "enlighten (v)",
+    "definition": "làm sáng tỏ, khai sáng",
+    "transcription": "/ɪnˈlaɪ.t̬ən/"
+  },
+  {
+    "id": 385,
+    "word": "enroll (v)",
+    "definition": "đăng ký, ghi tên",
+    "transcription": "/ɪnˈrəʊl/"
+  },
+  {
+    "id": 386,
+    "word": "ensure (v)",
+    "definition": "bảo đảm, chắc chắn",
+    "transcription": "/ɪnˈʃʊr/"
+  },
+  {
+    "id": 387,
+    "word": "enterprise (n)",
+    "definition": "xí nghiệp, doanh nghiệp",
+    "transcription": "/ˈen.t̬ɚ.praɪz/"
+  },
+  {
+    "id": 388,
+    "word": "enthusiastic (adj)",
+    "definition": "nhiệt tình, hứng khởi",
+    "transcription": "/ɪnˌθuː.ziˈæs.tɪk/"
+  },
+  {
+    "id": 389,
+    "word": "enthusiastically (adv)",
+    "definition": "hăng say, nhiệt tình",
+    "transcription": "/ɪnˌθuː.ziˈæs.tɪ.kəl.i/"
+  },
+  {
+    "id": 390,
+    "word": "entitlement (n)",
+    "definition": "quyền hạn, sự được phép làm",
+    "transcription": "/ɪnˈtaɪ.t̬əl.mənt/"
+  },
+  {
+    "id": 391,
+    "word": "entrée (n)",
+    "definition": "món chính",
+    "transcription": "/ˈɑːn.treɪ/"
+  },
+  {
+    "id": 393,
+    "word": "environment (n)",
+    "definition": "môi trường",
+    "transcription": "/ɪnˈvaɪ.rən.mənt/"
+  },
+  {
+    "id": 394,
+    "word": "environmental (adj)",
+    "definition": "(thuộc) môi trường",
+    "transcription": "/ɪnˌvaɪ.rənˈmen.t̬əl/"
+  },
+  {
+    "id": 395,
+    "word": "equivalent (adj, n)",
+    "definition": "tương đương; vật tương đương",
+    "transcription": "/ɪˈkwɪv.əl.ənt/"
+  },
+  {
+    "id": 396,
+    "word": "essential (adj)",
+    "definition": "(thuộc) bản chất, cốt lõi",
+    "transcription": "/ɪˈsen.ʃəl/"
+  },
+  {
+    "id": 397,
+    "word": "estimate (v)",
+    "definition": "ước tính, dự đoán",
+    "transcription": "/ˈes.tə.meɪt/"
+  },
+  {
+    "id": 398,
+    "word": "evaluate (v)",
+    "definition": "ước lượng, đánh giá",
+    "transcription": "/ɪˈvæl.ju.eɪt/"
+  },
+  {
+    "id": 399,
+    "word": "evolve (v)",
+    "definition": "tiến hóa",
+    "transcription": "/ɪˈvɑːlv/"
+  },
+  {
+    "id": 400,
+    "word": "event (n)",
+    "definition": "sự kiện, sự việc",
+    "transcription": "/ɪˈvent/"
+  },
+  {
+    "id": 401,
+    "word": "evidence (n)",
+    "definition": "bằng chứng, chứng cớ",
+    "transcription": "/ˈev.ə.dəns/"
+  },
+  {
+    "id": 402,
+    "word": "exact (adj)",
+    "definition": "chính xác, đúng",
+    "transcription": "/ɪɡˈzækt/"
+  },
+  {
+    "id": 403,
+    "word": "examination (n)",
+    "definition": "sự khám xét, kỳ thi",
+    "transcription": "/ɪɡˌzæm.əˈneɪ.ʃən/"
+  },
+  {
+    "id": 404,
+    "word": "examine (v)",
+    "definition": "khảo sát, kiểm tra",
+    "transcription": "/ɪɡˈzæm.ɪn/"
+  },
+  {
+    "id": 405,
+    "word": "excel (v)",
+    "definition": "hơn, vượt trội",
+    "transcription": "/ɪkˈsel/"
+  },
+  {
+    "id": 406,
+    "word": "excellent (adj)",
+    "definition": "xuất sắc, ưu tú",
+    "transcription": "/ˈek.səl.ənt/"
+  },
+  {
+    "id": 407,
+    "word": "executive (adj, n)",
+    "definition": "(thuộc) chấp hành, sự thi hành; tổ chức hành pháp",
+    "transcription": "/ɪɡˈzek.jə.t̬ɪv/"
+  },
+  {
+    "id": 408,
+    "word": "exhibit (v)",
+    "definition": "trưng bày, triển lãm",
+    "transcription": "/ɪɡˈzɪb.ɪt/"
+  },
+  {
+    "id": 409,
+    "word": "expand (v)",
+    "definition": "mở rộng, nở phồng",
+    "transcription": "/ɪkˈspænd/"
+  },
+  {
+    "id": 410,
+    "word": "expansion (n)",
+    "definition": "sử mở rộng, giãn nở",
+    "transcription": "/ɪkˈspæn.ʃən/"
+  },
+  {
+    "id": 411,
+    "word": "expect (v)",
+    "definition": "chờ đợi, trông chờ",
+    "transcription": "/ɪkˈspekt/"
+  },
+  {
+    "id": 412,
+    "word": "expectation (n)",
+    "definition": "sự mong chờ, ngóng đợi",
+    "transcription": "/ˌek.spekˈteɪ.ʃən/"
+  },
+  {
+    "id": 413,
+    "word": "expenditure (n)",
+    "definition": "sự tiêu dùng, phí tổn",
+    "transcription": "/ɪkˈspen.də.tʃɚ/"
+  },
+  {
+    "id": 414,
+    "word": "expense (n)",
+    "definition": "chi phí, sự tiêu dùng",
+    "transcription": "/ɪkˈspens/"
+  },
+  {
+    "id": 415,
+    "word": "expensive (adj)",
+    "definition": "đắt tiền, đắt đỏ",
+    "transcription": "/ɪkˈspen.sɪv/"
+  },
+  {
+    "id": 416,
+    "word": "experience (n)",
+    "definition": "trải nghiệm, kinh nghiệm",
+    "transcription": "/ɪkˈspɪr.i.əns/"
+  },
+  {
+    "id": 417,
+    "word": "experienced (adj)",
+    "definition": "người từng trải, người có kinh nghiệm",
+    "transcription": "/ɪkˈspɪə.ri.ənst/"
+  },
+  {
+    "id": 418,
+    "word": "experiment (n, v)",
+    "definition": "thí nghiệm, thử nghiệm",
+    "transcription": "/ɪkˈsper.ə.mənt/"
+  },
+  {
+    "id": 419,
+    "word": "exploration (n)",
+    "definition": "cuộc thăm dò, thám hiểm",
+    "transcription": "/ˌek.spləˈreɪ.ʃən/"
+  },
+  {
+    "id": 420,
+    "word": "express (n, v)",
+    "definition": "công văn hỏa tốc; trình bày, diễn đạt",
+    "transcription": "/ɪkˈspres/"
+  },
+  {
+    "id": 421,
+    "word": "extend (v)",
+    "definition": "duỗi thẳng, nới rộng, gia hạn",
+    "transcription": "/ɪkˈstend/"
+  },
+  {
+    "id": 422,
+    "word": "extension (n)",
+    "definition": "sự mở rộng, gia hạn",
+    "transcription": "/ɪkˈsten.ʃən/"
+  },
+  {
+    "id": 423,
+    "word": "external (adj)",
+    "definition": "bên ngoài, đối ngoại",
+    "transcription": "/ɪkˈstɝː.nəl/"
+  },
+  {
+    "id": 424,
+    "word": "facility (n)",
+    "definition": "điều kiện thuận lợi, sự dễ dàng, thuận lợi",
+    "transcription": "/fəˈsɪl.ə.t̬i/"
+  },
+  {
+    "id": 425,
+    "word": "factor (n)",
+    "definition": "nhân tố",
+    "transcription": "/ˈfæk.tɚ/"
+  },
+  {
+    "id": 426,
+    "word": "factory (n)",
+    "definition": "nhà máy, xí nghiệp",
+    "transcription": "/ˈfæk.tɚ.i/"
+  },
+  {
+    "id": 427,
+    "word": "fail (v)",
+    "definition": "thất bại, trượt (kì thi)",
+    "transcription": "/feɪl/"
+  },
+  {
+    "id": 428,
+    "word": "failure (n)",
+    "definition": "sự thất bại",
+    "transcription": "/ˈfeɪ.ljɚ/"
+  },
+  {
+    "id": 429,
+    "word": "fair (n, adj)",
+    "definition": "hội chợ, phiên chợ; công bằng, không thiên vị",
+    "transcription": "/fer/"
+  },
+  {
+    "id": 430,
+    "word": "famed (adj)",
+    "definition": "nổi tiếng, lừng danh",
+    "transcription": "/feɪmd/"
+  },
+  {
+    "id": 431,
+    "word": "fare (n, v)",
+    "definition": "tiền xe, tiền vé",
+    "transcription": "/fer/"
+  },
+  {
+    "id": 433,
+    "word": "fault (n)",
+    "definition": "lỗi, sai lầm",
+    "transcription": "/fɑːlt/"
+  },
+  {
+    "id": 434,
+    "word": "faulty (adj)",
+    "definition": "có thiếu sót, mắc khuyết điểm",
+    "transcription": "/ˈfɑːl.t̬i/"
+  },
+  {
+    "id": 435,
+    "word": "favor (n, v)",
+    "definition": "thiện ý, sự yêu mến; ưu đãi, thiên vị",
+    "transcription": "/ˈfeɪ.vɚ/"
+  },
+  {
+    "id": 436,
+    "word": "fax (n)",
+    "definition": "bản fax",
+    "transcription": "/fæks/"
+  },
+  {
+    "id": 437,
+    "word": "feature (n)",
+    "definition": "nét, đặc điểm",
+    "transcription": "/ˈfiː.tʃɚ/"
+  },
+  {
+    "id": 438,
+    "word": "fee (n)",
+    "definition": "lệ phí, tiền thù lao",
+    "transcription": "/fiː/"
+  },
+  {
+    "id": 439,
+    "word": "feedback (n, v)",
+    "definition": "phản hồi, góp ý",
+    "transcription": "/ˈfiːd.bæk/"
+  },
+  {
+    "id": 440,
+    "word": "figure (n, v)",
+    "definition": "hình dáng, nhân vật; đánh giá, tính toán",
+    "transcription": "/ˈfɪɡ.jɚ/"
+  },
+  {
+    "id": 441,
+    "word": "file (n)",
+    "definition": "hồ sơ, túi đựng tài liệu",
+    "transcription": "/faɪl/"
+  },
+  {
+    "id": 442,
+    "word": "fill (v)",
+    "definition": "làm đầy, nhồi nhét",
+    "transcription": "/fɪl/"
+  },
+  {
+    "id": 443,
+    "word": "final (adj)",
+    "definition": "cuối cùng",
+    "transcription": "/ˈfaɪ.nəl/"
+  },
+  {
+    "id": 444,
+    "word": "finance (n, v)",
+    "definition": "tài chính; hỗ trợ tài chính",
+    "transcription": "/ˈfaɪ.næns/"
+  },
+  {
+    "id": 445,
+    "word": "financial (adj)",
+    "definition": "(thuộc) tài chính",
+    "transcription": "/faɪˈnæn.ʃəl/"
+  },
+  {
+    "id": 447,
+    "word": "fix (n, v)",
+    "definition": "sửa chữa",
+    "transcription": "/fɪks/"
+  },
+  {
+    "id": 449,
+    "word": "flexible (adj)",
+    "definition": "linh hoạt, không cố định",
+    "transcription": "/ˈflek.sə.bəl/"
+  },
+  {
+    "id": 450,
+    "word": "flight (n)",
+    "definition": "chuyến bay, sự rút chạy",
+    "transcription": "/flaɪt/"
+  },
+  {
+    "id": 451,
+    "word": "flight attendant (n)",
+    "definition": "tiếp viên hàng không",
+    "transcription": "/ˈflaɪt əˌten.dənt/"
+  },
+  {
+    "id": 452,
+    "word": "fluctuate (v)",
+    "definition": "dao động, lên xuống",
+    "transcription": "/ˈflʌk.tʃu.eɪt/"
+  },
+  {
+    "id": 453,
+    "word": "fluctuation (n)",
+    "definition": "sự dao động",
+    "transcription": "/ˌflʌk.tʃuˈeɪ.ʃən/"
+  },
+  {
+    "id": 454,
+    "word": "focus (v, n)",
+    "definition": "tập trung",
+    "transcription": "/ˈfoʊ.kəs/"
+  },
+  {
+    "id": 455,
+    "word": "focused (adj)",
+    "definition": "tập trung, chú ý",
+    "transcription": "/ˈfoʊ.kəst/"
+  },
+  {
+    "id": 456,
+    "word": "fold (v, n)",
+    "definition": "gấp, vén; nếp gấp",
+    "transcription": "/foʊld/"
+  },
+  {
+    "id": 457,
+    "word": "folder (n)",
+    "definition": "bìa cứng, xấp tài liệu",
+    "transcription": "/ˈfoʊl.dɚ/"
+  },
+  {
+    "id": 458,
+    "word": "force (n)",
+    "definition": "sức mạnh, quyền lực",
+    "transcription": "/fɔːrs/"
+  },
+  {
+    "id": 459,
+    "word": "forecast (n, v)",
+    "definition": "dự đoán, tiên đoán",
+    "transcription": "/ˈfɔːr.kæst/"
+  },
+  {
+    "id": 460,
+    "word": "foreign (adj)",
+    "definition": "nước ngoài, ngoại quốc",
+    "transcription": "/ˈfɔːr.ən/"
+  },
+  {
+    "id": 461,
+    "word": "forget (v)",
+    "definition": "quên",
+    "transcription": "/fɚˈɡet/"
+  },
+  {
+    "id": 462,
+    "word": "forgetful (adj)",
+    "definition": "tính hay quên, có trí nhớ tồi",
+    "transcription": "/fɚˈɡet.fəl/"
+  },
+  {
+    "id": 463,
+    "word": "form (n)",
+    "definition": "dáng hình; tạo hình",
+    "transcription": "/fɔːrm/"
+  },
+  {
+    "id": 464,
+    "word": "forward (adv)",
+    "definition": "về phía trước, tiến lên",
+    "transcription": "/ˈfɔːr.wɚd/"
+  },
+  {
+    "id": 465,
+    "word": "frank (adj)",
+    "definition": "ngay thẳng, bộc trực",
+    "transcription": "/fræŋk/"
+  },
+  {
+    "id": 466,
+    "word": "frankly (adv)",
+    "definition": "thẳng thắn",
+    "transcription": "/ˈfræŋ.kli/"
+  },
+  {
+    "id": 467,
+    "word": "fuel (n)",
+    "definition": "chất đốt, nhiên liệu",
+    "transcription": "/ˈfjuː.əl/"
+  },
+  {
+    "id": 468,
+    "word": "fulfill (v)",
+    "definition": "làm đầy",
+    "transcription": "/fʊlˈfɪl/"
+  },
+  {
+    "id": 469,
+    "word": "function (v, n)",
+    "definition": "hoạt động; chức năng",
+    "transcription": "/ˈfʌŋk.ʃən/"
+  },
+  {
+    "id": 470,
+    "word": "functional (adj)",
+    "definition": "(thuộc) chức năng",
+    "transcription": "/ˈfʌŋk.ʃən.əl/"
+  },
+  {
+    "id": 471,
+    "word": "fundraising (n)",
+    "definition": "sự huy động vốn",
+    "transcription": "/ˈfʌndˌreɪ.zɪŋ/"
+  },
+  {
+    "id": 472,
+    "word": "furniture (n)",
+    "definition": "đồ đạc",
+    "transcription": "/ˈfɝː.nɪ.tʃɚ/"
+  },
+  {
+    "id": 473,
+    "word": "further (adj, adv)",
+    "definition": "xa hơn, kỹ hơn",
+    "transcription": "/ˈfɝː.ðɚ/"
+  },
+  {
+    "id": 474,
+    "word": "gesture (n)",
+    "definition": "điệu bộ, cử chỉ",
+    "transcription": "/ˈdʒes.tʃɚ/"
+  },
+  {
+    "id": 475,
+    "word": "goal (n)",
+    "definition": "khung thành, cầu môn",
+    "transcription": "/ɡoʊl/"
+  },
+  {
+    "id": 477,
+    "word": "goods (n)",
+    "definition": "của cải, hàng hóa",
+    "transcription": "/ɡʊdz/"
+  },
+  {
+    "id": 478,
+    "word": "gradually (adv)",
+    "definition": "dần dần, từ từ",
+    "transcription": "/ˈɡrædʒ.u.ə.li/"
+  },
+  {
+    "id": 479,
+    "word": "grievance (n)",
+    "definition": "lời than trách",
+    "transcription": "/ˈɡriː.vəns/"
+  },
+  {
+    "id": 480,
+    "word": "grill (n, v)",
+    "definition": "chả nướng; nướng, thiêu đốt",
+    "transcription": "/ɡrɪl/"
+  },
+  {
+    "id": 481,
+    "word": "growth (n)",
+    "definition": "sự tăng trưởng, mức độ tăng trưởng",
+    "transcription": "/ɡroʊθ/"
+  },
+  {
+    "id": 482,
+    "word": "guarantee (n, v)",
+    "definition": "sự đảm bảo; cam kết",
+    "transcription": "/ˌɡer.ənˈtiː/"
+  },
+  {
+    "id": 483,
+    "word": "guideline (n)",
+    "definition": "quy tắc, nguyên tắc",
+    "transcription": "/ˈɡaɪd.laɪn/"
+  },
+  {
+    "id": 484,
+    "word": "haggle (n, v)",
+    "definition": "sự mặc cả; tranh cãi",
+    "transcription": "/ˈhæɡ.əl/"
+  },
+  {
+    "id": 485,
+    "word": "handle (n, v)",
+    "definition": "cán cầm, tay cầm; xử lý",
+    "transcription": "/ˈhæn.dəl/"
+  },
+  {
+    "id": 486,
+    "word": "handy (adj)",
+    "definition": "thuận tiện, sẵn tiện",
+    "transcription": "/ˈhæn.di/"
+  },
+  {
+    "id": 487,
+    "word": "harbor (n, v)",
+    "definition": "bến cảng; che giấu",
+    "transcription": "/ˈhɑː.bər/"
+  },
+  {
+    "id": 489,
+    "word": "harmful (adj)",
+    "definition": "gây tai hại, có hại",
+    "transcription": "/ˈhɑːrm.fəl/"
+  },
+  {
+    "id": 490,
+    "word": "hazardous (adj)",
+    "definition": "mạo hiểm, nguy hiểm",
+    "transcription": "/ˈhæz.ɚ.dəs/"
+  },
+  {
+    "id": 491,
+    "word": "head office (n)",
+    "definition": "cơ quan đầu não, tổng công ty",
+    "transcription": "/ˌhed ˈɑː.fɪs/"
+  },
+  {
+    "id": 492,
+    "word": "headquarters (n)",
+    "definition": "sở chỉ huy, bộ chỉ huy",
+    "transcription": "/ˈhedˌkwɔːr.t̬ɚz/"
+  },
+  {
+    "id": 493,
+    "word": "hesitate (v)",
+    "definition": "do dự, ngập ngừng",
+    "transcription": "/ˈhez.ə.teɪt/"
+  },
+  {
+    "id": 494,
+    "word": "hesitation (n)",
+    "definition": "sự ngập ngừng, do dự",
+    "transcription": "/ˌhez.əˈteɪ.ʃən/"
+  },
+  {
+    "id": 495,
+    "word": "hide (n, v)",
+    "definition": "che giấu, che đậy",
+    "transcription": "/haɪd/"
+  },
+  {
+    "id": 496,
+    "word": "highlight (n, v)",
+    "definition": "điểm nổi bật; làm nổi bật",
+    "transcription": "/ˈhaɪ.laɪt/"
+  },
+  {
+    "id": 497,
+    "word": "highly (adv)",
+    "definition": "rất, lắm, tốt",
+    "transcription": "/ˈhaɪ.li/"
+  },
+  {
+    "id": 498,
+    "word": "hike (n)",
+    "definition": "cuộc đi bộ, cuộc hành quân; đi bộ đường dài",
+    "transcription": "/haɪk/"
+  },
+  {
+    "id": 499,
+    "word": "hire (n, v)",
+    "definition": "sự thuê; thuê, mướn",
+    "transcription": "/haɪr/"
+  },
+  {
+    "id": 500,
+    "word": "hold (n, v)",
+    "definition": "sự cầm, nắm; cầm, giữ",
+    "transcription": "/hoʊld/"
+  },
+  {
+    "id": 501,
+    "word": "host (n, v)",
+    "definition": "chủ nhà, người chủ trì; tổ chức, đăng cai",
+    "transcription": "/hoʊst/"
+  },
+  {
+    "id": 502,
+    "word": "identification (n)",
+    "definition": "sự phát hiện, nhận diện",
+    "transcription": "/aɪˌden.t̬ə.fəˈkeɪ.ʃən/"
+  },
+  {
+    "id": 503,
+    "word": "identify (v)",
+    "definition": "nhận diện, nhận biết",
+    "transcription": "/aɪˈden.t̬ə.faɪ/"
+  },
+  {
+    "id": 504,
+    "word": "imaginative (adj)",
+    "definition": "tưởng tượng, không có thực",
+    "transcription": "/ɪˈmædʒ.ə.nə.t̬ɪv/"
+  },
+  {
+    "id": 505,
+    "word": "immediate (adj)",
+    "definition": "ngay lập tức, trực tiếp",
+    "transcription": "/ɪˈmiː.di.ət/"
+  },
+  {
+    "id": 506,
+    "word": "immediately (adv)",
+    "definition": "ngay lập tức, tức thì",
+    "transcription": "/ɪˈmiː.di.ət.li/"
+  },
+  {
+    "id": 507,
+    "word": "impact (n, v)",
+    "definition": "tác động, ảnh hưởng",
+    "transcription": "/ˈɪm.pækt/"
+  },
+  {
+    "id": 508,
+    "word": "impatient (adj)",
+    "definition": "thiếu kiên nhẫn",
+    "transcription": "/ɪmˈpeɪ.ʃənt/"
+  },
+  {
+    "id": 509,
+    "word": "impersonate (v)",
+    "definition": "mạo danh, đóng vai, nhại lại",
+    "transcription": "/ɪmˈpɝː.sən.eɪt/"
+  },
+  {
+    "id": 510,
+    "word": "implement (n, v)",
+    "definition": "dụng cụ, phương tiện; thi hành, thực hiện, áp dụng",
+    "transcription": "/ˈɪm.plə.ment/"
+  },
+  {
+    "id": 511,
+    "word": "imply (v)",
+    "definition": "ngụ ý, ý nói",
+    "transcription": "/ɪmˈplaɪ/"
+  },
+  {
+    "id": 512,
+    "word": "impression (n)",
+    "definition": "ấn tượng",
+    "transcription": "/ɪmˈpreʃ.ən/"
+  },
+  {
+    "id": 514,
+    "word": "improper (adj)",
+    "definition": "không thích hợp, không phù hợp",
+    "transcription": "/ɪmˈprɑː.pɚ/"
+  },
+  {
+    "id": 515,
+    "word": "improve (v)",
+    "definition": "cải thiện",
+    "transcription": "/ɪmˈpruːv/"
+  },
+  {
+    "id": 516,
+    "word": "improvement (n)",
+    "definition": "sự cải thiện, cải tiến",
+    "transcription": "/ɪmˈpruːv.mənt/"
+  },
+  {
+    "id": 517,
+    "word": "incentive (adj, n)",
+    "definition": "khuyến khích; sự khích lệ, thúc đẩy",
+    "transcription": "/ɪnˈsen.t̬ɪv/"
+  },
+  {
+    "id": 518,
+    "word": "inclined (adj)",
+    "definition": "có thiên hướng, khuynh hướng",
+    "transcription": "/ɪnˈklaɪnd/"
+  },
+  {
+    "id": 519,
+    "word": "include (v)",
+    "definition": "bao gồm, gồm có",
+    "transcription": "/ɪnˈkluːd/"
+  },
+  {
+    "id": 520,
+    "word": "inclusion (n)",
+    "definition": "sự bao gồm, tính vào",
+    "transcription": "/ɪnˈkluː.ʒən/"
+  },
+  {
+    "id": 521,
+    "word": "income (n)",
+    "definition": "thu nhập, lợi tức",
+    "transcription": "/ˈɪn.kʌm/"
+  },
+  {
+    "id": 522,
+    "word": "inconvenience (n)",
+    "definition": "sự bất tiện, phiền hà",
+    "transcription": "/ˌɪn.kənˈviːn.jəns/"
+  },
+  {
+    "id": 523,
+    "word": "increase (v, n)",
+    "definition": "sự tăng lên; tăng thêm",
+    "transcription": "/ɪnˈkriːs/"
+  },
+  {
+    "id": 524,
+    "word": "indicate (v)",
+    "definition": "chỉ ra, chứng tỏ, biểu thị",
+    "transcription": "/ˈɪn.də.keɪt/"
+  },
+  {
+    "id": 525,
+    "word": "indication (n)",
+    "definition": "sự biểu thị, biểu lộ",
+    "transcription": "/ˌɪn.dəˈkeɪ.ʃən/"
+  },
+  {
+    "id": 526,
+    "word": "individual (n, v)",
+    "definition": "cá nhân; riêng lẻ, tách biệt",
+    "transcription": "/ˌɪn.dəˈvɪdʒ.u.əl/"
+  },
+  {
+    "id": 527,
+    "word": "individually (adv)",
+    "definition": "riêng lẻ",
+    "transcription": "/ˌɪn.dəˈvɪdʒ.u.ə.li/"
+  },
+  {
+    "id": 528,
+    "word": "inexperienced (adj)",
+    "definition": "thiếu kinh nghiệm",
+    "transcription": "/ˌɪn.ɪkˈspɪr.i.ənst/"
+  },
+  {
+    "id": 529,
+    "word": "infer (v)",
+    "definition": "suy ra, kết luận",
+    "transcription": "/-ˈfɝː/"
+  },
+  {
+    "id": 530,
+    "word": "inflate (v)",
+    "definition": "bơm phồng, thổi phồng",
+    "transcription": "/ɪnˈfleɪt/"
+  },
+  {
+    "id": 531,
+    "word": "inflation (n)",
+    "definition": "sự bơm phồng, lạm phát",
+    "transcription": "/ɪnˈfleɪ.ʃən/"
+  },
+  {
+    "id": 532,
+    "word": "influence (v)",
+    "definition": "ảnh hưởng, uy lực; chi phối, tác động",
+    "transcription": "/ˈɪn.flu.əns/"
+  },
+  {
+    "id": 533,
+    "word": "influential (adj)",
+    "definition": "có ảnh hưởng, có tác dụng",
+    "transcription": "/ˌɪn.fluˈen.ʃəl/"
+  },
+  {
+    "id": 534,
+    "word": "information (n)",
+    "definition": "thông tin",
+    "transcription": "/ˌɪn.fɚˈmeɪ.ʃən/"
+  },
+  {
+    "id": 535,
+    "word": "input (n)",
+    "definition": "dữ liệu đầu vào",
+    "transcription": "/ˈɪn.pʊt/"
+  },
+  {
+    "id": 536,
+    "word": "inquiry (n)",
+    "definition": "sự điều tra, thẩm vấn",
+    "transcription": "/ˈɪŋ.kwɚ.i/"
+  },
+  {
+    "id": 537,
+    "word": "install (v)",
+    "definition": "cài đặt, tải xuống",
+    "transcription": "/ɪnˈstɑːl/"
+  },
+  {
+    "id": 538,
+    "word": "installation (n)",
+    "definition": "sự cài đặt",
+    "transcription": "/ˌɪn.stəˈleɪ.ʃən/"
+  },
+  {
+    "id": 539,
+    "word": "insurance (n)",
+    "definition": "sự bảo hiểm, hợp đồng bảo hiểm",
+    "transcription": "/ɪnˈʃɜ.r.əns/"
+  },
+  {
+    "id": 540,
+    "word": "insure (v)",
+    "definition": "bảo hiểm, đảm bảo",
+    "transcription": "/ɪnˈʃʊr/"
+  },
+  {
+    "id": 541,
+    "word": "intend (v)",
+    "definition": "định, có ý định",
+    "transcription": "/ɪnˈtend/"
+  },
+  {
+    "id": 542,
+    "word": "intention (n)",
+    "definition": "dự định, ý định",
+    "transcription": "/ɪnˈten.ʃən/"
+  },
+  {
+    "id": 543,
+    "word": "intently (adv)",
+    "definition": "chăm chú, chú ý",
+    "transcription": "/ɪnˈtent.li/"
+  },
+  {
+    "id": 544,
+    "word": "intern (n)",
+    "definition": "thực tập sinh",
+    "transcription": "/ɪnˈtɝːn/"
+  },
+  {
+    "id": 545,
+    "word": "internal (adj)",
+    "definition": "bên trong, nội bộ",
+    "transcription": "/ɪnˈtɝː.nəl/"
+  },
+  {
+    "id": 546,
+    "word": "international (adj)",
+    "definition": "quốc tế, đa quốc gia",
+    "transcription": "/ˌɪn.t̬ɚˈnæʃ.ən.əl/"
+  },
+  {
+    "id": 547,
+    "word": "internship (n)",
+    "definition": "kỳ thực tập",
+    "transcription": "/ˈɪn.tɝːn.ʃɪp/"
+  },
+  {
+    "id": 548,
+    "word": "interrupt (v)",
+    "definition": "làm gián đoạn, ngắt quãng",
+    "transcription": "/ˌɪn.t̬əˈrʌpt/"
+  },
+  {
+    "id": 549,
+    "word": "interview (n, v)",
+    "definition": "phỏng vấn",
+    "transcription": "/ˈɪn.t̬ɚ.vjuː/"
+  },
+  {
+    "id": 550,
+    "word": "invaluable (adj)",
+    "definition": "vô giá",
+    "transcription": "/ɪnˈvæl.jə.bəl/"
+  },
+  {
+    "id": 551,
+    "word": "invent (v)",
+    "definition": "phát minh, sáng chế",
+    "transcription": "/ɪnˈvent/"
+  },
+  {
+    "id": 552,
+    "word": "invention (n)",
+    "definition": "sự phát minh, sáng kiến, sáng chế",
+    "transcription": "/ɪnˈven.ʃən/"
+  },
+  {
+    "id": 553,
+    "word": "inventory (n)",
+    "definition": "sự kiểm kê, bản kiểm kê",
+    "transcription": "/ˈɪn.vən.tɔːr.i/"
+  },
+  {
+    "id": 554,
+    "word": "invest (v)",
+    "definition": "đầu tư",
+    "transcription": "/ɪnˈvest/"
+  },
+  {
+    "id": 555,
+    "word": "investigation (n)",
+    "definition": "sự điều tra, nghiên cứu",
+    "transcription": "/ɪnˌves.təˈɡeɪ.ʃən/"
+  },
+  {
+    "id": 556,
+    "word": "investment (n)",
+    "definition": "sự đầu tư, vốn đầu tư",
+    "transcription": "/ɪnˈvest.mənt/"
+  },
+  {
+    "id": 557,
+    "word": "invite (v)",
+    "definition": "mời, rủ",
+    "transcription": "/ɪnˈvaɪt/"
+  },
+  {
+    "id": 559,
+    "word": "invoice (n)",
+    "definition": "hóa đơn",
+    "transcription": "/ˈɪn.vɔɪs/"
+  },
+  {
+    "id": 560,
+    "word": "isolate (v)",
+    "definition": "cô lập, cách ly",
+    "transcription": "/ˈaɪ.sə.leɪt/"
+  },
+  {
+    "id": 561,
+    "word": "item (n)",
+    "definition": "món đồ",
+    "transcription": "/ˈaɪ.t̬əm/"
+  },
+  {
+    "id": 563,
+    "word": "itemize (v)",
+    "definition": "trình bày thành từng khoản, từng món",
+    "transcription": "/ˈaɪ.t̬ə.maɪz/"
+  },
+  {
+    "id": 564,
+    "word": "itinerary (n)",
+    "definition": "hành trình, lịch trình",
+    "transcription": "/aɪˈtɪn.ə.rer.i/"
+  },
+  {
+    "id": 565,
+    "word": "jealous (adj)",
+    "definition": "ghen ghét, đố kỵ",
+    "transcription": "/ˈdʒel.əs/"
+  },
+  {
+    "id": 566,
+    "word": "jeopardize (v)",
+    "definition": "gây nguy hại, đe dọa",
+    "transcription": "/ˈdʒep.ɚ.daɪz/"
+  },
+  {
+    "id": 567,
+    "word": "jeopardy (n)",
+    "definition": "nguy cơ, sự nguy hiểm",
+    "transcription": "/ˈdʒep.ɚ.di/"
+  },
+  {
+    "id": 568,
+    "word": "jobless (adj)",
+    "definition": "thất nghiệp, không có việc làm",
+    "transcription": "/ˈdʒɑːb.ləs/"
+  },
+  {
+    "id": 569,
+    "word": "join (v)",
+    "definition": "nối, ghép",
+    "transcription": "/dʒɔɪn/"
+  },
+  {
+    "id": 571,
+    "word": "joint (n, adj)",
+    "definition": "mối nối, khớp; chung",
+    "transcription": "/dʒɔɪnt/"
+  },
+  {
+    "id": 572,
+    "word": "journal (n)",
+    "definition": "báo, tạp chí",
+    "transcription": "/ˈdʒɝː.nəl/"
+  },
+  {
+    "id": 573,
+    "word": "journey (n)",
+    "definition": "cuộc hành trình",
+    "transcription": "/ˈdʒɝː.ni/"
+  },
+  {
+    "id": 574,
+    "word": "judge (n, v)",
+    "definition": "quan toàn, thẩm phán, người phán xử; xét xử, phân xử",
+    "transcription": "/dʒʌdʒ/"
+  },
+  {
+    "id": 575,
+    "word": "justice (n)",
+    "definition": "sự công bằng, luật pháp",
+    "transcription": "/ˈdʒʌs.tɪs/"
+  },
+  {
+    "id": 576,
+    "word": "justification (n)",
+    "definition": "sự bào chữa, biện hộ",
+    "transcription": "/ˌdʒʌs.tə.fəˈkeɪ.ʃən/"
+  },
+  {
+    "id": 577,
+    "word": "justify (v)",
+    "definition": "bào chữa, phân bua, biện hộ",
+    "transcription": "/ˈdʒʌs.tə.faɪ/"
+  },
+  {
+    "id": 578,
+    "word": "keen (adj)",
+    "definition": "say mê, ham thích",
+    "transcription": "/kiːn/"
+  },
+  {
+    "id": 579,
+    "word": "keep (v)",
+    "definition": "giữ lại, giam giữ",
+    "transcription": "/kiːp/"
+  },
+  {
+    "id": 580,
+    "word": "knowledge (n)",
+    "definition": "kiến thức, sự hiểu biết",
+    "transcription": "/ˈnɑː.lɪdʒ/"
+  },
+  {
+    "id": 581,
+    "word": "knowledgeable (adj)",
+    "definition": "thông thạo, thành thạo, am tường",
+    "transcription": "/´nɔlidʒəbl/"
+  },
+  {
+    "id": 582,
+    "word": "label (n)",
+    "definition": "nhãn, nhãn hiệu",
+    "transcription": "/’leɪbl/"
+  },
+  {
+    "id": 583,
+    "word": "labor (n)",
+    "definition": "lao động, công việc chân tay",
+    "transcription": "/’leibə/"
+  },
+  {
+    "id": 584,
+    "word": "lack (n, v)",
+    "definition": "sự thiếu, thiếu sót",
+    "transcription": "/læk/"
+  },
+  {
+    "id": 585,
+    "word": "landlord (n)",
+    "definition": "chủ nhà (nhà cho thuê)",
+    "transcription": "/’lændlɔ:d/"
+  },
+  {
+    "id": 586,
+    "word": "laptop (n)",
+    "definition": "máy tính",
+    "transcription": "/´læp¸tɔp/"
+  },
+  {
+    "id": 587,
+    "word": "launch (n)",
+    "definition": "Xuồng lớn",
+    "transcription": "/lɔ:ntʃ/"
+  },
+  {
+    "id": 588,
+    "word": "law (n)",
+    "definition": "luật, nội quy, quy định",
+    "transcription": "/lɑː/"
+  },
+  {
+    "id": 589,
+    "word": "lay (n)",
+    "definition": "bài thơ ngắn, bài vè ngắn",
+    "transcription": "/lei/"
+  },
+  {
+    "id": 590,
+    "word": "leak (n)",
+    "definition": "lỗ thủng, lỗ rò, khe hở",
+    "transcription": "/li:k/"
+  },
+  {
+    "id": 591,
+    "word": "lean (n)",
+    "definition": "độ nghiêng, độ dốc",
+    "transcription": "/li:n/"
+  },
+  {
+    "id": 592,
+    "word": "lease (n)",
+    "definition": "hợp đồng cho thuê (bất động sản)",
+    "transcription": "/li:s/"
+  },
+  {
+    "id": 593,
+    "word": "leisure (n)",
+    "definition": "thì giờ rỗi rãi, lúc thư nhàn",
+    "transcription": "/ˈliʒər , ˈlɛʒər/"
+  },
+  {
+    "id": 594,
+    "word": "lend (v)",
+    "definition": "cho vay, cho mượn",
+    "transcription": "/lend/"
+  },
+  {
+    "id": 595,
+    "word": "liability (n)",
+    "definition": "trách nhiệm pháp lý, nghĩa vụ pháp lý",
+    "transcription": "/,laiə’biliti/"
+  },
+  {
+    "id": 596,
+    "word": "license (n)",
+    "definition": "bản quyền",
+    "transcription": "/lái:sn/"
+  },
+  {
+    "id": 597,
+    "word": "licensing (n)",
+    "definition": "sự cấp giấy phép",
+    "transcription": "/ˈlaɪ.sən.sɪŋ/"
+  },
+  {
+    "id": 598,
+    "word": "lie (n)",
+    "definition": "sự nói dối, sự nói láo, sự nói điêu, sự dối trá",
+    "transcription": "/lai/"
+  },
+  {
+    "id": 599,
+    "word": "limited (adj)",
+    "definition": "hạn chế, có giới hạn",
+    "transcription": "/ˈlɪmɪtɪd/"
+  },
+  {
+    "id": 600,
+    "word": "limousine (n)",
+    "definition": "xe hơi",
+    "transcription": "/´limə¸zi:n/"
+  },
+  {
+    "id": 601,
+    "word": "list (n)",
+    "definition": "danh sách, sổ, bản kê khai",
+    "transcription": "/list/"
+  },
+  {
+    "id": 602,
+    "word": "livestock (n)",
+    "definition": "vật nuôi, thú nuôi",
+    "transcription": "/´laiv¸stɔk/"
+  },
+  {
+    "id": 603,
+    "word": "loan (n)",
+    "definition": "sự vay nợ",
+    "transcription": "/ləʊn/"
+  },
+  {
+    "id": 604,
+    "word": "lobby (n)",
+    "definition": "hành lang",
+    "transcription": "/lɒb.i/"
+  },
+  {
+    "id": 605,
+    "word": "local (adj)",
+    "definition": "địa phương",
+    "transcription": "/’ləʊk(ə)l/"
+  },
+  {
+    "id": 606,
+    "word": "locate (v)",
+    "definition": "trụ sở ở, nằm ở",
+    "transcription": "/loʊˈkeɪt/"
+  },
+  {
+    "id": 607,
+    "word": "log on (v)",
+    "definition": "kết nối với hệ thống",
+    "transcription": "/lɔg/"
+  },
+  {
+    "id": 608,
+    "word": "log (n)",
+    "definition": "khúc gỗ mới đốn hạ",
+    "transcription": "/lɔg/"
+  },
+  {
+    "id": 609,
+    "word": "loyal (adj)",
+    "definition": "trung thành, trung nghĩa, trung kiên",
+    "transcription": "/’lɔiəl/"
+  },
+  {
+    "id": 610,
+    "word": "luggage (n)",
+    "definition": "hành lý",
+    "transcription": "/’lʌgiʤ/"
+  },
+  {
+    "id": 611,
+    "word": "luxurious (adj)",
+    "definition": "sang trọng, lộng lẫy; xa hoa",
+    "transcription": "/lʌg´zjuəriəs/"
+  },
+  {
+    "id": 612,
+    "word": "luxury (n)",
+    "definition": "sự xa xỉ, sự xa hoa",
+    "transcription": "/lʌk.ʃər.i/"
+  },
+  {
+    "id": 613,
+    "word": "maintain (v)",
+    "definition": "giữ gìn, duy trì; bảo vệ",
+    "transcription": "/mein´tein/"
+  },
+  {
+    "id": 614,
+    "word": "maintenance (n)",
+    "definition": "sự giữ gìn, sự duy trì; sự bảo vệ",
+    "transcription": "/´meintənəns/"
+  },
+  {
+    "id": 615,
+    "word": "major (n)",
+    "definition": "chuyên đề",
+    "transcription": "/ˈmeɪdʒər/"
+  },
+  {
+    "id": 616,
+    "word": "manage (v)",
+    "definition": "quản lý",
+    "transcription": "/’mænɪʤ/"
+  },
+  {
+    "id": 617,
+    "word": "managerial (adj)",
+    "definition": "(thuộc) người quản lý, (thuộc) giám đốc",
+    "transcription": "/¸mæni´dʒiəriəl/"
+  },
+  {
+    "id": 618,
+    "word": "mandatory (adj)",
+    "definition": "có tính cách bắt buộc",
+    "transcription": "/’mændətəri/"
+  },
+  {
+    "id": 619,
+    "word": "manufacture (n)",
+    "definition": "sự chế tạo, sự sản xuất",
+    "transcription": "/,mænju’fæktʃə/"
+  },
+  {
+    "id": 620,
+    "word": "manufacturing (n)",
+    "definition": "sự sản xuất; sự chế tạo; sự gia công",
+    "transcription": "/¸mænju´fæktʃəriη/"
+  },
+  {
+    "id": 621,
+    "word": "marketing (n)",
+    "definition": "tiếp thị",
+    "transcription": "/’mɑ:kitiɳ/"
+  },
+  {
+    "id": 622,
+    "word": "mechanic (n)",
+    "definition": "thợ máy, công nhân cơ khí",
+    "transcription": "/məˈkænɪk/"
+  },
+  {
+    "id": 623,
+    "word": "medical (adj)",
+    "definition": "(thuộc) y học",
+    "transcription": "/’medikə/"
+  },
+  {
+    "id": 624,
+    "word": "medication (n)",
+    "definition": "sự bốc thuốc, sự cho thuốc",
+    "transcription": "/ˌmɛdɪˈkeɪʃən/"
+  },
+  {
+    "id": 625,
+    "word": "medicine (n)",
+    "definition": "y học",
+    "transcription": "/’medisn/"
+  },
+  {
+    "id": 626,
+    "word": "meeting (n)",
+    "definition": "(chính trị) cuộc mít tinh, cuộc biểu tình",
+    "transcription": "/’mi:tiɳ/"
+  },
+  {
+    "id": 627,
+    "word": "membership (n)",
+    "definition": "tư cách hội viên, địa vị hội viên",
+    "transcription": "/’membəʃip/"
+  },
+  {
+    "id": 628,
+    "word": "memorandum (n)",
+    "definition": "bản ghi nhớ",
+    "transcription": "/¸memə´rændəm/"
+  },
+  {
+    "id": 629,
+    "word": "mention (n)",
+    "definition": "sự kể ra, sự nói đến, sự đề cập",
+    "transcription": "/’menʃn/"
+  },
+  {
+    "id": 630,
+    "word": "merchandise (n)",
+    "definition": "hàng hóa",
+    "transcription": "/´mə:tʃən¸daiz/"
+  },
+  {
+    "id": 631,
+    "word": "mere (n)",
+    "definition": "ao hồ",
+    "transcription": "/miə/"
+  },
+  {
+    "id": 632,
+    "word": "merge (v)",
+    "definition": "hoà vào; kết hợp; hợp nhất",
+    "transcription": "/mə:dʤ/"
+  },
+  {
+    "id": 633,
+    "word": "merger (n)",
+    "definition": "sự liên doanh liên kết",
+    "transcription": "/´mə:dʒə/"
+  },
+  {
+    "id": 634,
+    "word": "mileage (n)",
+    "definition": "tổng số dặm đã đi được",
+    "transcription": "/´mailidʒ/"
+  },
+  {
+    "id": 635,
+    "word": "million (n)",
+    "definition": "một triệu",
+    "transcription": "/´miljən/"
+  },
+  {
+    "id": 636,
+    "word": "mimic (adj)",
+    "definition": "giả; bắt chước",
+    "transcription": "/´mimik/"
+  },
+  {
+    "id": 637,
+    "word": "mishear (v)",
+    "definition": "nghe lầm",
+    "transcription": "/¸mis´hiə/"
+  },
+  {
+    "id": 638,
+    "word": "misleading (adj)",
+    "definition": "làm cho lạc đường, làm cho lạc lối",
+    "transcription": "/mis´li:diη/"
+  },
+  {
+    "id": 639,
+    "word": "misrepresent (v)",
+    "definition": "trình bày sai, miêu tả sai",
+    "transcription": "/¸misrepri´zent/"
+  },
+  {
+    "id": 640,
+    "word": "monitor (n)",
+    "definition": "lớp trưởng, cán bộ lớp (ở trường học)",
+    "transcription": "/’mɔnitə/"
+  },
+  {
+    "id": 641,
+    "word": "monument (n)",
+    "definition": "vật kỷ niệm, đài kỷ niệm, bia kỷ niệm",
+    "transcription": "/’mɔnjumənt/"
+  },
+  {
+    "id": 642,
+    "word": "moral (adj)",
+    "definition": "(thuộc) đạo đức, phẩm hạnh",
+    "transcription": "/ˈmɔːr.əl/"
+  },
+  {
+    "id": 645,
+    "word": "mortgage (n)",
+    "definition": "cầm cố, thế chấp",
+    "transcription": "/’mɔ:gidʤ/"
+  },
+  {
+    "id": 646,
+    "word": "motivate (v)",
+    "definition": "thúc đẩy, làm động cơ thúc đẩy",
+    "transcription": "/´mouti¸veit/"
+  },
+  {
+    "id": 647,
+    "word": "motivation (n)",
+    "definition": "sự thúc đẩy, động cơ thúc đẩy",
+    "transcription": "/,mouti’veiʃn/"
+  },
+  {
+    "id": 648,
+    "word": "napkin (n)",
+    "definition": "khăn ăn",
+    "transcription": "/’næpkin/"
+  },
+  {
+    "id": 649,
+    "word": "narrow (adj)",
+    "definition": "hẹp, chật hẹp, eo hẹp",
+    "transcription": "/’nærou/"
+  },
+  {
+    "id": 650,
+    "word": "narrowing (n)",
+    "definition": "sự thu hẹp, sự co hẹp",
+    "transcription": "/’nærouwiŋ/"
+  },
+  {
+    "id": 651,
+    "word": "neighborhood (n)",
+    "definition": "hàng xóm",
+    "transcription": "/ˈneɪbərˌhʊd/"
+  },
+  {
+    "id": 652,
+    "word": "network (n)",
+    "definition": "lưới, đồ dùng kiểu lưới",
+    "transcription": "/’netwə:k/"
+  },
+  {
+    "id": 653,
+    "word": "nominate (v)",
+    "definition": "chỉ định, chọn, bổ nhiệm",
+    "transcription": "/’nɔmineit/"
+  },
+  {
+    "id": 654,
+    "word": "nomination (n)",
+    "definition": "sự chỉ định, sự bổ nhiệm",
+    "transcription": "/,nɔmi’neiʃn/"
+  },
+  {
+    "id": 655,
+    "word": "notice (n)",
+    "definition": "thông tri, yết thị, thông báo",
+    "transcription": "/’nәƱtis/"
+  },
+  {
+    "id": 656,
+    "word": "notify (v)",
+    "definition": "báo, khai báo; thông báo",
+    "transcription": "/nəʊ.tɪ.faɪ/"
+  },
+  {
+    "id": 657,
+    "word": "objection (n)",
+    "definition": "sự phản đối, sự chống đối",
+    "transcription": "/əb’ʤekʃn/"
+  },
+  {
+    "id": 658,
+    "word": "objective (adj)",
+    "definition": "khách quan",
+    "transcription": "/əb´dʒektiv/"
+  },
+  {
+    "id": 659,
+    "word": "obligation (n)",
+    "definition": "nghĩa vụ; bổn phận",
+    "transcription": "/,ɔbli’geiʃn/"
+  },
+  {
+    "id": 660,
+    "word": "oblige (v)",
+    "definition": "bắt buộc, cưỡng bách; đặt nghĩa vụ cho",
+    "transcription": "/ə’blaiʤ/"
+  },
+  {
+    "id": 661,
+    "word": "obtain (v)",
+    "definition": "đạt được, giành được, thu được",
+    "transcription": "/əb’teɪn/"
+  },
+  {
+    "id": 662,
+    "word": "obviously (adv)",
+    "definition": "một cách rõ ràng; có thể thấy được",
+    "transcription": "/’ɔbviəsli/"
+  },
+  {
+    "id": 663,
+    "word": "occupation (n)",
+    "definition": "sự chiếm giữ, sự chiếm đóng",
+    "transcription": "/,ɔkju’peiʃn/"
+  },
+  {
+    "id": 664,
+    "word": "occur (v)",
+    "definition": "xảy ra, xảy đến, xuất hiện, tìm thấy",
+    "transcription": "/ə’kə:/"
+  },
+  {
+    "id": 665,
+    "word": "officer (n)",
+    "definition": "sĩ quan",
+    "transcription": "/´ɔfisə/"
+  },
+  {
+    "id": 666,
+    "word": "official (adj)",
+    "definition": "(thuộc) chính quyền; (thuộc) văn phòng",
+    "transcription": "/ə’fiʃəl/"
+  },
+  {
+    "id": 667,
+    "word": "onward (adj)",
+    "definition": "về phía trước, tiến lên, hướng tới",
+    "transcription": "/’ɔnwəd/"
+  },
+  {
+    "id": 668,
+    "word": "operate (v)",
+    "definition": "hoạt động; đang làm việc, thi hành (máy…)",
+    "transcription": "/’ɔpəreit/"
+  },
+  {
+    "id": 669,
+    "word": "operation (n)",
+    "definition": "sự hoạt động; quá trình hoạt động",
+    "transcription": "/,ɔpə’reiʃn/"
+  },
+  {
+    "id": 670,
+    "word": "opinion (n)",
+    "definition": "ý kiến, quan điểm",
+    "transcription": "/ə’pinjən/"
+  },
+  {
+    "id": 671,
+    "word": "opportunity (n)",
+    "definition": "cơ hội, thời cơ, dịp may",
+    "transcription": "/ɒpərˈtyunɪti/"
+  },
+  {
+    "id": 672,
+    "word": "optimistic (adj)",
+    "definition": "lạc quan, yêu đời",
+    "transcription": "/¸ɔpti´mistik/"
+  },
+  {
+    "id": 673,
+    "word": "order (n)",
+    "definition": "thứ, bậc, ngôi, hàng, cấp, loại, giai cấp",
+    "transcription": "/’ɔ:də/"
+  },
+  {
+    "id": 674,
+    "word": "organization (n)",
+    "definition": "sự tổ chức, sự cấu tạo",
+    "transcription": "/,ɔ:gənai’zeiʃn/"
+  },
+  {
+    "id": 675,
+    "word": "organize (v)",
+    "definition": "tổ chức, cấu tạo, thiết lập",
+    "transcription": "/´ɔ:gə¸naiz/"
+  },
+  {
+    "id": 676,
+    "word": "organized (adj)",
+    "definition": "có trật tự, ngăn nắp, hữu hiệu",
+    "transcription": "/ˈɔːr.ɡən.aɪzd/"
+  },
+  {
+    "id": 677,
+    "word": "outline (n)",
+    "definition": "nét phác thảo, đề cương; sự vạch ra những nét chính",
+    "transcription": "/´aut¸lain/"
+  },
+  {
+    "id": 678,
+    "word": "outlook (n)",
+    "definition": "quang cảnh, viễn cảnh",
+    "transcription": "/´aut¸luk/"
+  },
+  {
+    "id": 679,
+    "word": "outstanding (adj)",
+    "definition": "nổi bật, đáng chú ý; nổi tiếng, vượt trội",
+    "transcription": "/¸aut´stændiη/"
+  },
+  {
+    "id": 680,
+    "word": "overall (adj)",
+    "definition": "toàn bộ, toàn thể, bao gồm mọi thứ",
+    "transcription": "/ˈoʊvərˌɔl/"
+  },
+  {
+    "id": 681,
+    "word": "overdraft (n)",
+    "definition": "số tiền chi trội; số tiền rút quá số tiền gửi",
+    "transcription": "/´ouvə¸dra:ft/"
+  },
+  {
+    "id": 682,
+    "word": "overtime (adj)",
+    "definition": "quá giờ, ngoài giờ (quy định)",
+    "transcription": "/´ouvətaim/"
+  },
+  {
+    "id": 683,
+    "word": "overview (n)",
+    "definition": "sự khái quát; miêu tả chung, ngắn gọn",
+    "transcription": "/´ouvə¸vju:/"
+  },
+  {
+    "id": 684,
+    "word": "owe (v)",
+    "definition": "nợ, hàm ơn",
+    "transcription": "/ou/"
+  },
+  {
+    "id": 685,
+    "word": "package (v)",
+    "definition": "đóng gói, đóng kiện, xếp vào bao bì",
+    "transcription": "/pæk.ɪdʒ/"
+  },
+  {
+    "id": 686,
+    "word": "package (n)",
+    "definition": "gói đồ, bưu kiện; hộp để đóng hàng, thùng hàng",
+    "transcription": "/pæk.ɪdʒ/"
+  },
+  {
+    "id": 687,
+    "word": "parcel (n)",
+    "definition": "gói; bưu kiện",
+    "transcription": "/’pɑ:s(ə)l/"
+  },
+  {
+    "id": 688,
+    "word": "parking (n)",
+    "definition": "bãi đỗ xe",
+    "transcription": "/ˈpɑːr.kɪŋ/"
+  },
+  {
+    "id": 689,
+    "word": "participant (n)",
+    "definition": "người tham gia, người tham dự",
+    "transcription": "/pa:´tisipənt/"
+  },
+  {
+    "id": 690,
+    "word": "particularly (adv)",
+    "definition": "đặc biệt, đặc thù; cá biệt, riêng biệt",
+    "transcription": "/pə´tikjuləli/"
+  },
+  {
+    "id": 691,
+    "word": "passenger (n)",
+    "definition": "hành khách (đi tàu xe…)",
+    "transcription": "/’pæsindʤə/"
+  },
+  {
+    "id": 692,
+    "word": "patent (adj)",
+    "definition": "tài tình, khéo léo, tinh xảo",
+    "transcription": "/’peitənt/"
+  },
+  {
+    "id": 693,
+    "word": "patented (adj)",
+    "definition": "đã có bằng sáng chế, môn bài",
+    "transcription": "/ˈpeɪtəntɪd, ˈpætəntɪd/"
+  },
+  {
+    "id": 694,
+    "word": "patience (n)",
+    "definition": "tính kiên nhẫn, tính nhẫn nại; sự bền chí",
+    "transcription": "/´peiʃəns/"
+  },
+  {
+    "id": 695,
+    "word": "payment (n)",
+    "definition": "sự trả tiền, số tiền trả; sự bồi thường, tiền bồi thường",
+    "transcription": "/’peim(ə)nt/"
+  },
+  {
+    "id": 696,
+    "word": "perform (v)",
+    "definition": "biểu diễn, trình diễn (kịch, điệu nhảy…); đóng",
+    "transcription": "/pə´fɔ:m/"
+  },
+  {
+    "id": 697,
+    "word": "performance (n)",
+    "definition": "sự biểu diễn, việc đóng (phim, kịch…); cuộc biểu diễn",
+    "transcription": "/pə’fɔ:məns/"
+  },
+  {
+    "id": 698,
+    "word": "permanent (adj)",
+    "definition": "lâu dài, vĩnh cửu; thường xuyên",
+    "transcription": "/’pə:mənənt/"
+  },
+  {
+    "id": 699,
+    "word": "permission (n)",
+    "definition": "sự cho phép, sự chấp nhận; giấy phép",
+    "transcription": "/pə’miʃn/"
+  },
+  {
+    "id": 700,
+    "word": "permit (v)",
+    "definition": "cho phép, cho cơ hội; thừa nhận",
+    "transcription": "/’pər’mɪt/"
+  },
+  {
+    "id": 701,
+    "word": "personal (adj)",
+    "definition": "cá nhân, tư, riêng",
+    "transcription": "/’pə:snl/"
+  },
+  {
+    "id": 702,
+    "word": "personalized (v)",
+    "definition": "cá nhân hoá",
+    "transcription": "/´pə:sənə¸laiz/"
+  },
+  {
+    "id": 703,
+    "word": "personnel (n)",
+    "definition": "nhân viên, công chức (cơ quan, nhà máy…)",
+    "transcription": "/¸pə:sə´nel/"
+  },
+  {
+    "id": 704,
+    "word": "persuade (v)",
+    "definition": "thuyết phục",
+    "transcription": "/pə’sweid/"
+  },
+  {
+    "id": 705,
+    "word": "pessimistic (adj)",
+    "definition": "bi quan, yếm thế",
+    "transcription": "/¸pesi´mistik/"
+  },
+  {
+    "id": 706,
+    "word": "plant (n)",
+    "definition": "thực vật",
+    "transcription": "/plænt , plɑnt/"
+  },
+  {
+    "id": 707,
+    "word": "platform (n)",
+    "definition": "nền, bục, bệ",
+    "transcription": "/’plætfɔ:m/"
+  },
+  {
+    "id": 708,
+    "word": "pleasant (adj)",
+    "definition": "vui vẻ, dễ thương (người…)",
+    "transcription": "/’plezənt/"
+  },
+  {
+    "id": 709,
+    "word": "plow (n)",
+    "definition": "cái cày; công cụ giống như cái cày",
+    "transcription": "/plau/"
+  },
+  {
+    "id": 710,
+    "word": "plug (n)",
+    "definition": "phích cắm; ổ cắm điện",
+    "transcription": "/plʌg/"
+  },
+  {
+    "id": 711,
+    "word": "plumber (n)",
+    "definition": "thợ hàn chì, thợ ống nước",
+    "transcription": "/´plʌmə/"
+  },
+  {
+    "id": 712,
+    "word": "point (n)",
+    "definition": "điểm",
+    "transcription": "/pɔint/"
+  },
+  {
+    "id": 713,
+    "word": "pointless (adj)",
+    "definition": "vô nghĩa, không ý vị, lạc lõng",
+    "transcription": "/´pɔintlis/"
+  },
+  {
+    "id": 714,
+    "word": "policy (n)",
+    "definition": "chính sách (của chính phủ, đảng…)",
+    "transcription": "/pɔlisi/"
+  },
+  {
+    "id": 715,
+    "word": "polite (adj)",
+    "definition": "lễ phép, có lễ độ; lịch sự, lịch thiệp",
+    "transcription": "/pəˈlaɪt/"
+  },
+  {
+    "id": 716,
+    "word": "politician (n)",
+    "definition": "nhà chính trị; chính khách",
+    "transcription": "/,pɒlə’tɪʃn/"
+  },
+  {
+    "id": 717,
+    "word": "politics (n)",
+    "definition": "hoạt động chính trị, công việc chính trị",
+    "transcription": "/’pɔlitiks/"
+  },
+  {
+    "id": 718,
+    "word": "poll (n)",
+    "definition": "sự bầu cử; số phiếu bầu",
+    "transcription": "/poul/"
+  },
+  {
+    "id": 719,
+    "word": "pollute (v)",
+    "definition": "làm ô nhiễm, làm nhơ bẩn (nước…)",
+    "transcription": "/pəˈlut/"
+  },
+  {
+    "id": 720,
+    "word": "popular (adj)",
+    "definition": "được nhiều người ưa chuộng, được nhiều người ngưỡng mộ",
+    "transcription": "/ˈpɑːpjələr/"
+  },
+  {
+    "id": 721,
+    "word": "popularity (n)",
+    "definition": "tính đại chúng; tính phổ biến",
+    "transcription": "/ˌpɒpyəˈlærɪti/"
+  },
+  {
+    "id": 722,
+    "word": "position (n)",
+    "definition": "vị trí, chỗ (của một vật gì)",
+    "transcription": "/pəˈzɪʃən/"
+  },
+  {
+    "id": 723,
+    "word": "postpone (v)",
+    "definition": "hoãn lại, trì hoãn",
+    "transcription": "/pəʊst pəʊn/"
+  },
+  {
+    "id": 724,
+    "word": "postponement (n)",
+    "definition": "sự trì hoãn; trường hợp bị trì hoãn",
+    "transcription": "/poust´pounmənt/"
+  },
+  {
+    "id": 725,
+    "word": "potential (adj)",
+    "definition": "tiềm năng; tiềm tàng",
+    "transcription": "/pəˈtenʃl/"
+  },
+  {
+    "id": 726,
+    "word": "power (n)",
+    "definition": "khả năng; tài năng, năng lực",
+    "transcription": "/ˈpauə(r)/"
+  },
+  {
+    "id": 727,
+    "word": "practical (adj)",
+    "definition": "thực hành (đối với lý thuyết)",
+    "transcription": "/ˈpræktɪkəl/"
+  },
+  {
+    "id": 728,
+    "word": "practically (adv)",
+    "definition": "về mặt thực hành (đối với lý thuyết)",
+    "transcription": "/´præktikəli/"
+  },
+  {
+    "id": 729,
+    "word": "predict (v)",
+    "definition": "nói trước, tiên đoán, dự đoán",
+    "transcription": "/pri’dikt/"
+  },
+  {
+    "id": 730,
+    "word": "predictable (adj)",
+    "definition": "có thể đoán trước, có thể dự đoán, dự báo",
+    "transcription": "/pri’diktəbl/"
+  },
+  {
+    "id": 731,
+    "word": "prefer (v)",
+    "definition": "thích hơn, ưa hơn",
+    "transcription": "/pri’fə:/"
+  },
+  {
+    "id": 732,
+    "word": "preference (n)",
+    "definition": "sở thích; sự thích hơn, sự ưa hơn",
+    "transcription": "/’prefərəns/"
+  },
+  {
+    "id": 733,
+    "word": "premises (n)",
+    "definition": "biệt thự",
+    "transcription": "/’premis/"
+  },
+  {
+    "id": 734,
+    "word": "present (n)",
+    "definition": "hiện tại, hiện thời, hiện giờ, hiện nay",
+    "transcription": "prezәnt"
+  },
+  {
+    "id": 735,
+    "word": "press (n)",
+    "definition": "sự ép, sự nén, sự bóp, sự ấn",
+    "transcription": "/pres/"
+  },
+  {
+    "id": 736,
+    "word": "prevent (v)",
+    "definition": "ngăn cản; ngăn chặn, ngăn ngừa",
+    "transcription": "/pri’vent/"
+  },
+  {
+    "id": 737,
+    "word": "prevention (n)",
+    "definition": "sự ngăn cản, sự ngăn trở",
+    "transcription": "/pri’ven∫n/"
+  },
+  {
+    "id": 738,
+    "word": "priceless (adj)",
+    "definition": "vô giá; không định giá được",
+    "transcription": "/ˈpraɪslɪs/"
+  },
+  {
+    "id": 739,
+    "word": "principle (n)",
+    "definition": "gốc, nguồn gốc, yếu tố cơ bản",
+    "transcription": "/ˈprɪntsɪpl/"
+  },
+  {
+    "id": 740,
+    "word": "priority (n)",
+    "definition": "sự ưu thế (về cấp bậc); quyền ưu tiên",
+    "transcription": "/prai´ɔriti/"
+  },
+  {
+    "id": 741,
+    "word": "private (adj)",
+    "definition": "riêng, tư, cá nhân",
+    "transcription": "/ˈpraɪvɪt/"
+  },
+  {
+    "id": 742,
+    "word": "probability (n)",
+    "definition": "sự có thể có, khả năng có thể xảy ra",
+    "transcription": "/ˌprɒbəˈbɪlɪti/"
+  },
+  {
+    "id": 743,
+    "word": "probably (adv)",
+    "definition": "có khả năng, có lẽ, có thể",
+    "transcription": "/´prɔbəbli/"
+  },
+  {
+    "id": 744,
+    "word": "probationary (adj)",
+    "definition": "đang trong thời gian thử thách",
+    "transcription": "/prə´beiʃənəri/"
+  },
+  {
+    "id": 745,
+    "word": "process (n)",
+    "definition": "quá trình, sự tiến triển",
+    "transcription": "/’prouses/"
+  },
+  {
+    "id": 746,
+    "word": "profession (n)",
+    "definition": "nghề, nghề nghiệp",
+    "transcription": "/prə´feʃ(ə)n/"
+  },
+  {
+    "id": 747,
+    "word": "professional (adj)",
+    "definition": "(thuộc) nghề, (thuộc) nghề nghiệp; có tay nghề",
+    "transcription": "/prə’feʃənl/"
+  },
+  {
+    "id": 748,
+    "word": "profile (n)",
+    "definition": "tiểu sử sơ lược; mô tả sơ lược",
+    "transcription": "/´proufail/"
+  },
+  {
+    "id": 749,
+    "word": "profit (n)",
+    "definition": "thuận lợi; lợi ích, bổ ích",
+    "transcription": "/ˈprɒfɪt/"
+  },
+  {
+    "id": 750,
+    "word": "profitability (n)",
+    "definition": "sự có lợi, sự có ích; sự thuận lợi",
+    "transcription": "/’prɔfitə’biləti/"
+  },
+  {
+    "id": 751,
+    "word": "profitable (adj)",
+    "definition": "có lợi, có ích; thuận lợi",
+    "transcription": "/´prɑ:fɪtəbl/"
+  },
+  {
+    "id": 752,
+    "word": "progressive (adj)",
+    "definition": "tiến lên, tiến tới",
+    "transcription": "/prəˈgrɛsɪv/"
+  },
+  {
+    "id": 753,
+    "word": "prohibit (v)",
+    "definition": "cấm, ngăn cấm",
+    "transcription": "/proʊ’hɪbɪt/"
+  },
+  {
+    "id": 754,
+    "word": "project (n)",
+    "definition": "đề án, dự án; kế hoạch",
+    "transcription": "/ˈprɒdʒɛkt/"
+  },
+  {
+    "id": 755,
+    "word": "promote (v)",
+    "definition": "thăng chức, thăng cấp; đề bạt",
+    "transcription": "/prəˈmoʊt/"
+  },
+  {
+    "id": 756,
+    "word": "promotion (n)",
+    "definition": "sự thăng chức, sự đề bạt",
+    "transcription": "/prə’mou∫n/"
+  },
+  {
+    "id": 757,
+    "word": "promptly (adv)",
+    "definition": "mau lẹ, nhanh chóng; ngay lập tức",
+    "transcription": "/´prɔmptli/"
+  },
+  {
+    "id": 758,
+    "word": "properly (adv)",
+    "definition": "đúng đắn, hợp thức, hợp lệ",
+    "transcription": "/´prɔpəli/"
+  },
+  {
+    "id": 759,
+    "word": "property (n)",
+    "definition": "tài sản, của cải, vật sở hữu, người giàu có",
+    "transcription": "/’prɔpəti/"
+  },
+  {
+    "id": 760,
+    "word": "protect (v)",
+    "definition": "bảo vệ, bảo hộ, che chở",
+    "transcription": "/prə’tekt/"
+  },
+  {
+    "id": 761,
+    "word": "protection (n)",
+    "definition": "sự bảo vệ, sự bảo hộ, sự che chở",
+    "transcription": "/prə’tek∫n/"
+  },
+  {
+    "id": 762,
+    "word": "publicity (n)",
+    "definition": "sự công khai",
+    "transcription": "/pʌb’lɪsətɪ /"
+  },
+  {
+    "id": 763,
+    "word": "publicize (v)",
+    "definition": "đưa ra công khai; làm cho thiên hạ biết đến",
+    "transcription": "/´pʌbli¸saiz/"
+  },
+  {
+    "id": 764,
+    "word": "purchase (n)",
+    "definition": "sự mua, tậu; vật mua được, vật tậu được",
+    "transcription": "/’pə:t∫əs/"
+  },
+  {
+    "id": 765,
+    "word": "purpose (n)",
+    "definition": "mục đích, ý định",
+    "transcription": "/’pɜ:pəs/"
+  },
+  {
+    "id": 766,
+    "word": "pursue (v)",
+    "definition": "đuổi theo, đuổi bắt, truy nã, truy kích",
+    "transcription": "/pә’sju:/"
+  },
+  {
+    "id": 767,
+    "word": "qualification (n)",
+    "definition": "phẩm chất, năng lực",
+    "transcription": "/,kwalifi’keiSn/"
+  },
+  {
+    "id": 768,
+    "word": "qualified (adj)",
+    "definition": "đủ tư cách, khả năng, điều kiện",
+    "transcription": "/ˈkwɒləˌfaɪd/"
+  },
+  {
+    "id": 769,
+    "word": "qualify (v)",
+    "definition": "đủ tư cách, khả năng, điều kiện",
+    "transcription": "/’´kwɔli¸fai/"
+  },
+  {
+    "id": 770,
+    "word": "questionnaire (n)",
+    "definition": "bản câu hỏi (để điều tra, để thăm dò ý kiến)",
+    "transcription": "/ˌkwɛstʃəˈnɛər/"
+  },
+  {
+    "id": 771,
+    "word": "quotation (n)",
+    "definition": "sự trích dẫn, sự được trích dẫn",
+    "transcription": "/kwou’teiʃn/"
+  },
+  {
+    "id": 772,
+    "word": "quote (n)",
+    "definition": "lời trích dẫn; đoạn trích dẫn",
+    "transcription": "/kwout/"
+  },
+  {
+    "id": 773,
+    "word": "range (n)",
+    "definition": "dãy, hàng",
+    "transcription": "/reɪndʒ/"
+  },
+  {
+    "id": 774,
+    "word": "rare (adj)",
+    "definition": "hiếm, hiếm có, ít có",
+    "transcription": "/reə/"
+  },
+  {
+    "id": 775,
+    "word": "rate (n)",
+    "definition": "tỷ lệ",
+    "transcription": "/reit/"
+  },
+  {
+    "id": 776,
+    "word": "rational (adj)",
+    "definition": "có lý trí, dựa trên lý trí",
+    "transcription": "/´ræʃənəl/"
+  },
+  {
+    "id": 777,
+    "word": "raw (adj)",
+    "definition": "sống, thô",
+    "transcription": "/rɔ:/"
+  },
+  {
+    "id": 778,
+    "word": "reach (n)",
+    "definition": "sự chìa ra, sự trải ra",
+    "transcription": "/ri:tʃ/"
+  },
+  {
+    "id": 779,
+    "word": "realize (v)",
+    "definition": "thấy rõ, hiểu rõ, nhận thức rõ (việc gì…)",
+    "transcription": "/’riәlaiz/"
+  },
+  {
+    "id": 780,
+    "word": "rearrange (v)",
+    "definition": "sắp xếp lại, bố trí lại, sắp đặt lại",
+    "transcription": "/’ri:ə’reindʤ/"
+  },
+  {
+    "id": 781,
+    "word": "reasonable (adj)",
+    "definition": "có lý, hợp lý",
+    "transcription": "/´ri:zənəbl/"
+  },
+  {
+    "id": 782,
+    "word": "reasonably (adv)",
+    "definition": "hợp lý",
+    "transcription": "/ˈriː.zən.ə.bli/"
+  },
+  {
+    "id": 783,
+    "word": "receipt (n)",
+    "definition": "công thức (làm bánh, nấu món ăn…)",
+    "transcription": "/ri´si:t/"
+  },
+  {
+    "id": 784,
+    "word": "receive (v)",
+    "definition": "nhận, lĩnh, thu",
+    "transcription": "/ri’si:v/"
+  },
+  {
+    "id": 785,
+    "word": "recent (adj)",
+    "definition": "gần đây, xảy ra gần đây, mới đây",
+    "transcription": "/´ri:sənt/"
+  },
+  {
+    "id": 786,
+    "word": "reception (n)",
+    "definition": "sự nhận, sự thu nhận, sự lĩnh",
+    "transcription": "/ri’sep∫n/"
+  },
+  {
+    "id": 787,
+    "word": "receptive (adj)",
+    "definition": "dễ tiếp thu, dễ lĩnh hội",
+    "transcription": "/ri’septiv/"
+  },
+  {
+    "id": 788,
+    "word": "recipe (n)",
+    "definition": "công thức làm món ăn",
+    "transcription": "/´resəpi/"
+  },
+  {
+    "id": 789,
+    "word": "recognize (v)",
+    "definition": "công nhận, thừa nhận, chấp nhận",
+    "transcription": "/’rekəgnaiz/"
+  },
+  {
+    "id": 790,
+    "word": "recommend (v)",
+    "definition": "giới thiệu, tiến cử (người, vật…)",
+    "transcription": "/rekə’mend/"
+  },
+  {
+    "id": 791,
+    "word": "recommendation (n)",
+    "definition": "sự giới thiệu, sự tiến cử",
+    "transcription": "/¸rekəmen´deiʃən/"
+  },
+  {
+    "id": 792,
+    "word": "recruit (v)",
+    "definition": "tuyển, chiêu mộ (lính mới); tìm thêm",
+    "transcription": "/ri’kru:t/"
+  },
+  {
+    "id": 793,
+    "word": "recruitment (n)",
+    "definition": "sự tuyển mộ (lính), sự lấy thêm",
+    "transcription": "/ ri’kru;tm(ə)nt/"
+  },
+  {
+    "id": 794,
+    "word": "reduce (v)",
+    "definition": "thu nhỏ, làm giảm bớt",
+    "transcription": "/ri’dju:s/"
+  },
+  {
+    "id": 795,
+    "word": "reduction (n)",
+    "definition": "sự thu nhỏ, sự giảm bớt",
+    "transcription": "/ri´dʌkʃən/"
+  },
+  {
+    "id": 796,
+    "word": "redundant (adj)",
+    "definition": "thừa, dư",
+    "transcription": "/ri’dʌndənt/"
+  },
+  {
+    "id": 797,
+    "word": "refrigerator (n)",
+    "definition": "tủ lạnh",
+    "transcription": "/rɪˈfrɪdʒ.ər.eɪ.tər/"
+  },
+  {
+    "id": 798,
+    "word": "refund (n, v)",
+    "definition": "trả lại, sự trả lại",
+    "transcription": "/ˈrifʌnd/"
+  },
+  {
+    "id": 799,
+    "word": "refundable (adj)",
+    "definition": "có thể được trả lại tiền",
+    "transcription": "/ri´fʌndəbl/"
+  },
+  {
+    "id": 800,
+    "word": "refusal (n)",
+    "definition": "sự từ chối, sự khước từ; sự bị từ chối",
+    "transcription": "ri´fju:zl/"
+  },
+  {
+    "id": 801,
+    "word": "refuse (v)",
+    "definition": "từ chối, khước từ, cự tuyệt",
+    "transcription": "/rɪˈfyuz/"
+  },
+  {
+    "id": 802,
+    "word": "regarding (n)",
+    "definition": "về ( ai/cái gì), về việc, đối với (vấn đề…)",
+    "transcription": "/ri´ga:diη/"
+  },
+  {
+    "id": 803,
+    "word": "regardless (adv)",
+    "definition": "bất chấp, không đếm xỉa tới, không chú ý tới",
+    "transcription": "/ri´ga:dlis/"
+  },
+  {
+    "id": 804,
+    "word": "regional (adj)",
+    "definition": "(thuộc) vùng; địa phương",
+    "transcription": "/ˈridʒənl/"
+  },
+  {
+    "id": 805,
+    "word": "registration (n)",
+    "definition": "sự đăng ký, sự ghi vào sổ",
+    "transcription": "/,redʤis’treiʃn/"
+  },
+  {
+    "id": 806,
+    "word": "regret (n, v)",
+    "definition": "hối tiếc; sự ân hận",
+    "transcription": "/ri’gret/"
+  },
+  {
+    "id": 807,
+    "word": "regular (adj)",
+    "definition": "đều đặn, thường xuyên",
+    "transcription": "/ˈreɡ.jə.lɚ/"
+  },
+  {
+    "id": 808,
+    "word": "regularly (adv)",
+    "definition": "đều đặn, thường xuyên",
+    "transcription": "/´regjuləli/"
+  },
+  {
+    "id": 809,
+    "word": "regulate (v)",
+    "definition": "điều khiển",
+    "transcription": "/ˈreɡ.jə.leɪt/"
+  },
+  {
+    "id": 810,
+    "word": "reject (n, v)",
+    "definition": "vật bị loại, vật bỏ đi, vật không được chọn",
+    "transcription": "/’ri:ʤekt/"
+  },
+  {
+    "id": 811,
+    "word": "relax (v)",
+    "definition": "thư giãn, nghỉ ngơi",
+    "transcription": "/rɪˈlæks/"
+  },
+  {
+    "id": 812,
+    "word": "relaxation (n)",
+    "definition": "sự dịu đi, sự bớt căng thẳng",
+    "transcription": "/¸ri:læk´seiʃən/"
+  },
+  {
+    "id": 813,
+    "word": "release (v)",
+    "definition": "thả ra, trả lại tự do",
+    "transcription": "/rɪˈliːs/"
+  },
+  {
+    "id": 814,
+    "word": "relevant (adj)",
+    "definition": "thích đáng, thích hợp; xác đáng",
+    "transcription": "/´reləvənt/"
+  },
+  {
+    "id": 815,
+    "word": "remain (v)",
+    "definition": "duy trì",
+    "transcription": "/rɪˈmeɪn/"
+  },
+  {
+    "id": 816,
+    "word": "remarkable (adj)",
+    "definition": "đáng chú ý, đáng để ý",
+    "transcription": "/ri’ma:kәb(ә)l/"
+  },
+  {
+    "id": 817,
+    "word": "remind (v)",
+    "definition": "nhắc lại, nhớ lại",
+    "transcription": "/rɪˈmaɪnd/"
+  },
+  {
+    "id": 818,
+    "word": "reminder (n)",
+    "definition": "vật làm nhớ lại, cái làm nhớ lại",
+    "transcription": "/ri´maində/"
+  },
+  {
+    "id": 819,
+    "word": "remittance (n)",
+    "definition": "sự gửi tiền, sự gửi hàng",
+    "transcription": "/ri´mitəns/"
+  },
+  {
+    "id": 820,
+    "word": "remove (v)",
+    "definition": "dời đi, di chuyển, dọn, cất dọn",
+    "transcription": "/ri’mu:v/"
+  },
+  {
+    "id": 821,
+    "word": "remuneration (n)",
+    "definition": "tiền thù lao, tiền trả công",
+    "transcription": "/rɪˌmjuː.nəˈreɪ.ʃən/"
+  },
+  {
+    "id": 822,
+    "word": "renovate (v)",
+    "definition": "nâng cấp, cải tiến, đổi mới, sửa chữa lại",
+    "transcription": "/ˈrɛnəˌveɪt/"
+  },
+  {
+    "id": 823,
+    "word": "renovation (n)",
+    "definition": "sự nâng cấp, sự cải tiến",
+    "transcription": "/ˌren.əˈveɪ.ʃən/"
+  },
+  {
+    "id": 824,
+    "word": "rent (n)",
+    "definition": "sự thuê mướn",
+    "transcription": "/rent/"
+  },
+  {
+    "id": 825,
+    "word": "repair (v)",
+    "definition": "sửa chữa, sửa đổi",
+    "transcription": "/rɪˈper/"
+  },
+  {
+    "id": 826,
+    "word": "repayment (n)",
+    "definition": "sự trả lại",
+    "transcription": "/ri:´peimənt/"
+  },
+  {
+    "id": 827,
+    "word": "repetitive (adj)",
+    "definition": "có đặc trưng lặp đi lặp lại",
+    "transcription": "/rɪˈpet̬.ə.t̬ɪv/"
+  },
+  {
+    "id": 828,
+    "word": "replace (v)",
+    "definition": "thay thế, thay chỗ ai/cái gì",
+    "transcription": "/rɪpleɪs/"
+  },
+  {
+    "id": 829,
+    "word": "replacement (n)",
+    "definition": "sự thay thế, vật thay thế",
+    "transcription": "/rɪˈpleɪs.mənt/"
+  },
+  {
+    "id": 830,
+    "word": "report (n)",
+    "definition": "bản báo cáo, bản tường thuật; biên bản",
+    "transcription": "/ri’pɔ:t/"
+  },
+  {
+    "id": 831,
+    "word": "represent (v)",
+    "definition": "miêu tả, hình dung",
+    "transcription": "/ˌrep.rɪˈzent/"
+  },
+  {
+    "id": 832,
+    "word": "representative (adj)",
+    "definition": "miêu tả, biểu hiện",
+    "transcription": "/,repri’zentətiv/"
+  },
+  {
+    "id": 833,
+    "word": "request (n)",
+    "definition": "yêu cầu",
+    "transcription": "/rɪˈkwest/"
+  },
+  {
+    "id": 834,
+    "word": "require (v)",
+    "definition": "đòi hỏi, yêu cầu; quy định",
+    "transcription": "/ri’kwaiə(r)/"
+  },
+  {
+    "id": 835,
+    "word": "requirement (n)",
+    "definition": "yêu cầu, cần thiết",
+    "transcription": "/rɪˈkwaɪr.mənt/"
+  },
+  {
+    "id": 836,
+    "word": "reschedule (v)",
+    "definition": "lên lịch, sắp xếp lịch",
+    "transcription": "/ˌriːˈskedʒ.uːl/"
+  },
+  {
+    "id": 837,
+    "word": "rescue (v)",
+    "definition": "cứu ai đó khỏi nguy hiểm",
+    "transcription": "/ˈres.kjuː/"
+  },
+  {
+    "id": 838,
+    "word": "resemble (v)",
+    "definition": "giống nhau, giống ai đó",
+    "transcription": "/rɪˈzem.bəl/"
+  },
+  {
+    "id": 839,
+    "word": "reservation (n)",
+    "definition": "dự phòng",
+    "transcription": "/ˌrez.ɚˈveɪ.ʃən/"
+  },
+  {
+    "id": 840,
+    "word": "resign (v)",
+    "definition": "bỏ việc, từ chức",
+    "transcription": "/rɪˈzaɪn/"
+  },
+  {
+    "id": 841,
+    "word": "resist (v)",
+    "definition": "chống lại",
+    "transcription": "/rɪˈzɪst/"
+  },
+  {
+    "id": 842,
+    "word": "resolve (n, v)",
+    "definition": "Quyết tâm, ý kiên quyết",
+    "transcription": "/rɪ’zɑ:lv"
+  },
+  {
+    "id": 843,
+    "word": "respect (n)",
+    "definition": "sự kính trọng; sự ngưỡng mộ",
+    "transcription": "/riˈspekt/"
+  },
+  {
+    "id": 844,
+    "word": "respectable (adj)",
+    "definition": "đáng trọng; đáng kính",
+    "transcription": "/ris´pektəbl/"
+  },
+  {
+    "id": 845,
+    "word": "respond (v)",
+    "definition": "hưởng ứng",
+    "transcription": "/ri’spond/"
+  },
+  {
+    "id": 846,
+    "word": "responsibility (n)",
+    "definition": "trách nhiệm; sự chịu trách nhiệm; bổn phận; nghĩa vụ",
+    "transcription": "/rɪˌspɑːn.səˈbɪl.ə.t̬i/"
+  },
+  {
+    "id": 847,
+    "word": "responsible (adj)",
+    "definition": "chịu trách nhiệm",
+    "transcription": "/ri’spɔnsəbl/"
+  },
+  {
+    "id": 848,
+    "word": "restructure (v)",
+    "definition": "cơ cấu lại; tổ chức lại; sắp xếp lại",
+    "transcription": "/ri:´strʌktʃə/"
+  },
+  {
+    "id": 849,
+    "word": "resume (v)",
+    "definition": "lấy lại, chiếm lại, giành lại; hồi phục lại",
+    "transcription": "/ri´zju:m/"
+  },
+  {
+    "id": 850,
+    "word": "retail (n, adv)",
+    "definition": "sự bán lẻ, việc bán lẻ",
+    "transcription": "/ˈriteɪl , rɪˈteɪl/"
+  },
+  {
+    "id": 851,
+    "word": "retire (v)",
+    "definition": "rời bỏ, đi ra, rút về, lui về (một nơi nào kín đáo…)",
+    "transcription": "/ri´taiə /"
+  },
+  {
+    "id": 852,
+    "word": "retirement (n)",
+    "definition": "sự ẩn dật, sự về hưu",
+    "transcription": "/rɪˈtaɪərmənt/"
+  },
+  {
+    "id": 853,
+    "word": "revamp (v)",
+    "definition": "tân trang, sửa chữa",
+    "transcription": "/ˌriːˈvæmp/"
+  },
+  {
+    "id": 854,
+    "word": "revise (v, n)",
+    "definition": "đọc lại, xem lại, duyệt lại, xét lại",
+    "transcription": "/ri’vaiz/"
+  },
+  {
+    "id": 855,
+    "word": "revised (v, n)",
+    "definition": "đọc lại, xem lại, duyệt lại, xét lại",
+    "transcription": "/ri’vaiz/"
+  },
+  {
+    "id": 856,
+    "word": "right (n)",
+    "definition": "điều tốt, điều phải, điều đứng đắn",
+    "transcription": "/rait/"
+  },
+  {
+    "id": 857,
+    "word": "rival (n,adj)",
+    "definition": "đối thủ, địch thủ, đối địch, kình địch",
+    "transcription": "/raivl/"
+  },
+  {
+    "id": 858,
+    "word": "roadside (n,adj)",
+    "definition": "bờ đường, lề đường",
+    "transcription": "/´roud¸said/"
+  },
+  {
+    "id": 859,
+    "word": "roughly (adv)",
+    "definition": "ráp, xù xì, gồ ghề, không bằng phẳng",
+    "transcription": "/’rʌfli/"
+  },
+  {
+    "id": 860,
+    "word": "route (n)",
+    "definition": "tuyến đường; lộ trình; đường đi",
+    "transcription": "/raʊt/"
+  },
+  {
+    "id": 861,
+    "word": "runway (n)",
+    "definition": "đường băng",
+    "transcription": "/´rʌn¸wei/"
+  },
+  {
+    "id": 862,
+    "word": "salary (n)",
+    "definition": "tiền lương",
+    "transcription": "/ˈsæləri/"
+  },
+  {
+    "id": 863,
+    "word": "sale (n)",
+    "definition": "sự bán, việc bán",
+    "transcription": "/seil/"
+  },
+  {
+    "id": 864,
+    "word": "salvage (n)",
+    "definition": "sự cứu hộ; sự cứu chạy (khỏi đám cháy, mưa lũ..)",
+    "transcription": "/´sælvidʒ/"
+  },
+  {
+    "id": 865,
+    "word": "sample (n)",
+    "definition": "mẫu; vật mẫu, hàng mẫu",
+    "transcription": "/´sa:mpl/"
+  },
+  {
+    "id": 866,
+    "word": "satisfactory (adj)",
+    "definition": "vừa lòng, vừa ý; thoả mãn (tuy không xuất sắc lắm)",
+    "transcription": "/,sætis’fæktəri/"
+  },
+  {
+    "id": 867,
+    "word": "satisfied (adj)",
+    "definition": "cảm thấy hài lòng, cảm thấy vừa ý; thoả mãn",
+    "transcription": "/’sætisfaid/"
+  },
+  {
+    "id": 868,
+    "word": "satisfy (v)",
+    "definition": "làm thoả mãn, làm hài lòng",
+    "transcription": "/’sætisfai/"
+  },
+  {
+    "id": 869,
+    "word": "save (n)",
+    "definition": "cứu nguy, cứu vãn",
+    "transcription": "/seiv/"
+  },
+  {
+    "id": 870,
+    "word": "savvy (n)",
+    "definition": "sự hiểu biết, nắm rõ",
+    "transcription": "/ˈsæv.i/"
+  },
+  {
+    "id": 871,
+    "word": "scene (n)",
+    "definition": "quang cảnh",
+    "transcription": "/si:n/"
+  },
+  {
+    "id": 872,
+    "word": "scenery (n)",
+    "definition": "phong cảnh, cảnh vật",
+    "transcription": "/’si:nəri/"
+  },
+  {
+    "id": 873,
+    "word": "schedule (n)",
+    "definition": "kế hoạch làm việc, tiến độ thi công",
+    "transcription": "/’skedʒu:l/"
+  },
+  {
+    "id": 874,
+    "word": "scrutinize (v)",
+    "definition": "chăm chú, nhìn kỹ; xem xét kỹ lưỡng",
+    "transcription": "/´skru:ti¸naiz/"
+  },
+  {
+    "id": 875,
+    "word": "search (n, v)",
+    "definition": "sự nhìn để tìm, nhìn để tìm, thăm dò",
+    "transcription": "/sə:t∫/"
+  },
+  {
+    "id": 876,
+    "word": "secluded (adj)",
+    "definition": "hẻo lánh; không có nhiều người trông thấy",
+    "transcription": "/si´klu:did/"
+  },
+  {
+    "id": 877,
+    "word": "secretarial (adj)",
+    "definition": "(thuộc) thư ký",
+    "transcription": "/¸sekri´tɛəriəl/"
+  },
+  {
+    "id": 878,
+    "word": "secretary (n)",
+    "definition": "thư ký",
+    "transcription": "/’sekrətri/"
+  },
+  {
+    "id": 879,
+    "word": "select (v)",
+    "definition": "lựa chọn, chọn lọc, tuyển chọn",
+    "transcription": "/si´lekt/"
+  },
+  {
+    "id": 880,
+    "word": "selection (n)",
+    "definition": "sự lựa chọn, sự chọn lọc, sự tuyển lựa",
+    "transcription": "/si’lekʃn/"
+  },
+  {
+    "id": 881,
+    "word": "selective (adj)",
+    "definition": "có tuyển chọn; dựa trên sự tuyển chọn",
+    "transcription": "/si’lektiv/"
+  },
+  {
+    "id": 882,
+    "word": "seminar (n)",
+    "definition": "hội nghị chuyên đề",
+    "transcription": "/¸semi´na:/"
+  },
+  {
+    "id": 883,
+    "word": "senior (adj)",
+    "definition": "nhiều tuổi hơn; cao hơn về cấp bậc (chức quyền..); lâu năm hơn",
+    "transcription": "/’si:niə/"
+  },
+  {
+    "id": 884,
+    "word": "sequel (n)",
+    "definition": "sự tiếp tục, nối tiếp, kết quả",
+    "transcription": "/ˈsiː.kwəl/"
+  },
+  {
+    "id": 885,
+    "word": "serious (adj)",
+    "definition": "đứng đắn, nghiêm trang, nghiêm nghị",
+    "transcription": "/’siәriәs/"
+  },
+  {
+    "id": 886,
+    "word": "service (n)",
+    "definition": "sự phục vụ, sự hầu hạ",
+    "transcription": "/’sə:vis/"
+  },
+  {
+    "id": 887,
+    "word": "several (adj)",
+    "definition": "vài, riêng, cá nhân; khác nhau",
+    "transcription": "/’sevrəl/"
+  },
+  {
+    "id": 888,
+    "word": "shape (n)",
+    "definition": "hình, hình dạng, hình thù",
+    "transcription": "/ʃeip/"
+  },
+  {
+    "id": 889,
+    "word": "sharp (adj)",
+    "definition": "sắc, nhọn, bén",
+    "transcription": "/ʃɑrp/"
+  },
+  {
+    "id": 890,
+    "word": "shift (n)",
+    "definition": "sự thay đổi (về vị trí, bản chất, hình dáng..)",
+    "transcription": "/ʃift/"
+  },
+  {
+    "id": 891,
+    "word": "shine (n)",
+    "definition": "ánh sáng; ánh nắng; sự chói sáng, độ sáng",
+    "transcription": "/ʃain/"
+  },
+  {
+    "id": 892,
+    "word": "shipment (n)",
+    "definition": "việc gửi hàng; việc chất hàng lên tàu",
+    "transcription": "/´ʃipmənt/"
+  },
+  {
+    "id": 893,
+    "word": "shipping (n)",
+    "definition": "đang chuyển hàng",
+    "transcription": "/ˈʃɪp.ɪŋ/"
+  },
+  {
+    "id": 894,
+    "word": "shortage (n)",
+    "definition": "sự thiếu sót",
+    "transcription": "/ˈʃɔːr.t̬ɪdʒ/"
+  },
+  {
+    "id": 895,
+    "word": "shuttle (n)",
+    "definition": "xe đưa đón",
+    "transcription": "/ˈʃʌt̬.əl/"
+  },
+  {
+    "id": 896,
+    "word": "sightseeing (n)",
+    "definition": "tham quan",
+    "transcription": "/ˈsaɪtˌsiː.ɪŋ/"
+  },
+  {
+    "id": 897,
+    "word": "significant (adj)",
+    "definition": "quan trọng",
+    "transcription": "/sɪɡˈnɪf.ə.kənt/"
+  },
+  {
+    "id": 898,
+    "word": "simplify (v)",
+    "definition": "đơn giản hóa",
+    "transcription": "/ˈsɪm.plə.faɪ/"
+  },
+  {
+    "id": 899,
+    "word": "situation (n)",
+    "definition": "tình hình",
+    "transcription": "/ˌsɪtʃ.uˈeɪ.ʃən/"
+  },
+  {
+    "id": 900,
+    "word": "slump (v)",
+    "definition": "sự sụt giảm",
+    "transcription": "/slʌmp/"
+  },
+  {
+    "id": 901,
+    "word": "software (n)",
+    "definition": "phần mềm",
+    "transcription": "/ˈsɑːft.wer/"
+  },
+  {
+    "id": 902,
+    "word": "solar (adj)",
+    "definition": "hệ mặt trời",
+    "transcription": "/ˈsoʊ.lɚ/"
+  },
+  {
+    "id": 903,
+    "word": "spacious (adj)",
+    "definition": "rộng rãi",
+    "transcription": "/ˈspeɪ.ʃəs/"
+  },
+  {
+    "id": 904,
+    "word": "spare part (n)",
+    "definition": "phụ tùng",
+    "transcription": "/ˈspeər ˈpɑrt/"
+  },
+  {
+    "id": 905,
+    "word": "spare time (n)",
+    "definition": "thời gian rảnh",
+    "transcription": "/ˈspeər ˈtɑɪm/"
+  },
+  {
+    "id": 906,
+    "word": "specialize (v)",
+    "definition": "chuyên môn hóa",
+    "transcription": "/ˈspeʃ.ə.laɪz/"
+  },
+  {
+    "id": 907,
+    "word": "specialty (n)",
+    "definition": "chuyên môn",
+    "transcription": "/ˈspeʃ.əl.ti/"
+  },
+  {
+    "id": 908,
+    "word": "specification (n)",
+    "definition": "chi tiết, đặc điểm",
+    "transcription": "/ˌspes.ə.fəˈkeɪ.ʃən/"
+  },
+  {
+    "id": 909,
+    "word": "specify (v)",
+    "definition": "giải thích, miêu tả",
+    "transcription": "/ˈspes.ə.faɪ/"
+  },
+  {
+    "id": 910,
+    "word": "spectator (n)",
+    "definition": "khán giả",
+    "transcription": "/spekˈteɪ.t̬ɚ/"
+  },
+  {
+    "id": 911,
+    "word": "stable (adj)",
+    "definition": "ổn định",
+    "transcription": "/ˈsteɪ.bəl/"
+  },
+  {
+    "id": 912,
+    "word": "stadium (n)",
+    "definition": "sân vận động",
+    "transcription": "/ˈsteɪ.di.əm/"
+  },
+  {
+    "id": 913,
+    "word": "staff (n)",
+    "definition": "nhân viên",
+    "transcription": "/stæf/"
+  },
+  {
+    "id": 914,
+    "word": "stapler (n)",
+    "definition": "người phân loại",
+    "transcription": "/ˈsteɪ.plɚ/"
+  },
+  {
+    "id": 915,
+    "word": "stare (v)",
+    "definition": "nhìn chằm chằm",
+    "transcription": "/ster/"
+  },
+  {
+    "id": 916,
+    "word": "starter (n)",
+    "definition": "người ra lệnh xuất phát, món khai vị",
+    "transcription": "/ˈstɑːr.t̬ɚ/"
+  },
+  {
+    "id": 917,
+    "word": "stationery (n)",
+    "definition": "đồ dùng văn phòng",
+    "transcription": "/ˈsteɪ.ʃə.ner.i/"
+  },
+  {
+    "id": 918,
+    "word": "steep (adj)",
+    "definition": "quá quắt, không biết điều",
+    "transcription": "/stiːp/"
+  },
+  {
+    "id": 919,
+    "word": "stock (n)",
+    "definition": "kho hàng, kho dự trữ",
+    "transcription": "/stɑːk/"
+  },
+  {
+    "id": 920,
+    "word": "strategic (adj)",
+    "definition": "mang tính chiến lược",
+    "transcription": "/strəˈtiː.dʒɪk/"
+  },
+  {
+    "id": 921,
+    "word": "strategy (v)",
+    "definition": "chiến lược",
+    "transcription": "/’strætəʤɪ/"
+  },
+  {
+    "id": 922,
+    "word": "streamline (v)",
+    "definition": "dòng nước, luồng không khí",
+    "transcription": "/ˈstriːm.laɪn/"
+  },
+  {
+    "id": 923,
+    "word": "strike (v)",
+    "definition": "đánh đập",
+    "transcription": "/straɪk/"
+  },
+  {
+    "id": 924,
+    "word": "studio (n)",
+    "definition": "phòng thu âm",
+    "transcription": "/ˈstuː.di.oʊ/"
+  },
+  {
+    "id": 925,
+    "word": "stunning (adj)",
+    "definition": "tuyệt vời, lộng lẫy",
+    "transcription": "/ˈstʌn.ɪŋ/"
+  },
+  {
+    "id": 926,
+    "word": "submit (v)",
+    "definition": "xác nhận, gửi đi",
+    "transcription": "/səbˈmɪt/"
+  },
+  {
+    "id": 927,
+    "word": "subscribe (v)",
+    "definition": "đăng ký",
+    "transcription": "/səbˈskraɪb/"
+  },
+  {
+    "id": 928,
+    "word": "subscription (n)",
+    "definition": "sự đăng ký",
+    "transcription": "/səbˈskrɪp.ʃən/"
+  },
+  {
+    "id": 929,
+    "word": "subsidiary (adj)",
+    "definition": "sự lệ thuộc",
+    "transcription": "/səbˈsɪd.i.er.i/"
+  },
+  {
+    "id": 930,
+    "word": "suffocate (v)",
+    "definition": "làm ngạt, bóp nghẹt",
+    "transcription": "/ˈsʌf.ə.keɪt/"
+  },
+  {
+    "id": 931,
+    "word": "suggest (v)",
+    "definition": "đề xuất",
+    "transcription": "/səˈdʒest/"
+  },
+  {
+    "id": 932,
+    "word": "suggestion (n)",
+    "definition": "sự đề xuất",
+    "transcription": "/səˈdʒes.tʃən/"
+  },
+  {
+    "id": 933,
+    "word": "suit (n)",
+    "definition": "bộ vest",
+    "transcription": "/suːt/"
+  },
+  {
+    "id": 934,
+    "word": "suitability (n)",
+    "definition": "sự thích hợp",
+    "transcription": "/ˌsuː.t̬əˈbɪl.ə.t̬i/"
+  },
+  {
+    "id": 935,
+    "word": "suitable (adj)",
+    "definition": "phù hợp , thích hợp",
+    "transcription": "/ˈsuː.t̬ə.bəl/"
+  },
+  {
+    "id": 936,
+    "word": "supervise (v)",
+    "definition": "giám sát",
+    "transcription": "/ˈsuː.pɚ.vaɪz/"
+  },
+  {
+    "id": 937,
+    "word": "supervision (n)",
+    "definition": "sự giám sát",
+    "transcription": "/ˌsuː.pɚˈvɪʒ.ən/"
+  },
+  {
+    "id": 938,
+    "word": "supplier (n)",
+    "definition": "nhà cung cấp",
+    "transcription": "/səˈplaɪ.ɚ/"
+  },
+  {
+    "id": 939,
+    "word": "supply (v)",
+    "definition": "cung cấp",
+    "transcription": "/səˈplaɪ/"
+  },
+  {
+    "id": 940,
+    "word": "support (v)",
+    "definition": "trợ giúp",
+    "transcription": "/səˈpɔːrt/"
+  },
+  {
+    "id": 941,
+    "word": "supporter (n)",
+    "definition": "người trợ giúp",
+    "transcription": "/səˈpɔːr.t̬ɚ/"
+  },
+  {
+    "id": 942,
+    "word": "surrounding (adj)",
+    "definition": "bao quanh",
+    "transcription": "/səˈraʊn.dɪŋ/"
+  },
+  {
+    "id": 943,
+    "word": "suspicious (adj)",
+    "definition": "khả nghi",
+    "transcription": "/səˈspɪʃ.əs/"
+  },
+  {
+    "id": 944,
+    "word": "switchboard (n)",
+    "definition": "tổng đài",
+    "transcription": "/ˈswɪtʃ.bɔːrd/"
+  },
+  {
+    "id": 945,
+    "word": "systematic (adj)",
+    "definition": "có hệ thống",
+    "transcription": "/ˌsɪs.təˈmæt̬.ɪk/"
+  },
+  {
+    "id": 946,
+    "word": "takeover (n)",
+    "definition": "tiếp quản",
+    "transcription": "/ˈteɪkˌoʊ.vɚ/"
+  },
+  {
+    "id": 947,
+    "word": "tax (n)",
+    "definition": "thuế",
+    "transcription": "/tæks/"
+  },
+  {
+    "id": 948,
+    "word": "technical (adj)",
+    "definition": "có tính kỹ thuật",
+    "transcription": "/ˈtek.nɪ.kəl/"
+  },
+  {
+    "id": 949,
+    "word": "technician (n)",
+    "definition": "kỹ thuật viên",
+    "transcription": "/tekˈnɪʃ.ən/"
+  },
+  {
+    "id": 950,
+    "word": "temporary (adj)",
+    "definition": "tạm thời",
+    "transcription": "/ˈtem.pə.rer.i/"
+  },
+  {
+    "id": 951,
+    "word": "tenant (n)",
+    "definition": "người thuê nhà",
+    "transcription": "/ˈten.ənt/"
+  },
+  {
+    "id": 952,
+    "word": "terminate (v)",
+    "definition": "chấm dứt",
+    "transcription": "/ˈtɝː.mə.neɪt/"
+  },
+  {
+    "id": 953,
+    "word": "terrible (adj)",
+    "definition": "kinh khủng",
+    "transcription": "/ˈter.ə.bəl/"
+  },
+  {
+    "id": 954,
+    "word": "terrific (adj)",
+    "definition": "khủng khiếp",
+    "transcription": "/təˈrɪf.ɪk/"
+  },
+  {
+    "id": 955,
+    "word": "theoretical (adj)",
+    "definition": "mang tính lý thuyết",
+    "transcription": "/ˌθiː.əˈret̬.kəl/"
+  },
+  {
+    "id": 956,
+    "word": "theory (n)",
+    "definition": "học thuyết",
+    "transcription": "/ˈθɪr.i/"
+  },
+  {
+    "id": 957,
+    "word": "thorough (adj)",
+    "definition": "triệt để",
+    "transcription": "/ˈθɝː.ə/"
+  },
+  {
+    "id": 958,
+    "word": "tidy (adj)",
+    "definition": "ngăn nắp",
+    "transcription": "/ˈtaɪ.di/"
+  },
+  {
+    "id": 959,
+    "word": "tip (n)",
+    "definition": "tiền boa",
+    "transcription": "/tɪp/"
+  },
+  {
+    "id": 960,
+    "word": "tour (n)",
+    "definition": "chuyến du lịch",
+    "transcription": "/tʊr/"
+  },
+  {
+    "id": 961,
+    "word": "tourism (n)",
+    "definition": "du lịch",
+    "transcription": "/ˈtʊr.ɪ.zəm/"
+  },
+  {
+    "id": 962,
+    "word": "tourist (n)",
+    "definition": "du khách",
+    "transcription": "/ˈtʊr.ɪst/"
+  },
+  {
+    "id": 963,
+    "word": "towel (n)",
+    "definition": "cái khăn lau",
+    "transcription": "/taʊəl/"
+  },
+  {
+    "id": 964,
+    "word": "tower (n)",
+    "definition": "tòa nhà, tháp",
+    "transcription": "/ˈtaʊ.ɚ/"
+  },
+  {
+    "id": 965,
+    "word": "track (n)",
+    "definition": "con đường",
+    "transcription": "/træk/"
+  },
+  {
+    "id": 966,
+    "word": "trade (n)",
+    "definition": "sự trao đổi (hàng hóa, vật phẩm)",
+    "transcription": "/treɪd/"
+  },
+  {
+    "id": 967,
+    "word": "tradition (n)",
+    "definition": "sự truyền thống",
+    "transcription": "/trəˈdɪʃ.ən/"
+  },
+  {
+    "id": 968,
+    "word": "traffic (n)",
+    "definition": "giao thông",
+    "transcription": "/ˈtræf.ɪk/"
+  },
+  {
+    "id": 969,
+    "word": "training (n)",
+    "definition": "sự huấn luyện, sự đào tạo",
+    "transcription": "/ˈtreɪ.nɪŋ/"
+  },
+  {
+    "id": 970,
+    "word": "transfer (v)",
+    "definition": "chuyển khoản",
+    "transcription": "/ˈtræns.fɝː/"
+  },
+  {
+    "id": 971,
+    "word": "transform (v)",
+    "definition": "biến đổi",
+    "transcription": "/trænsˈfɔːrm/"
+  },
+  {
+    "id": 972,
+    "word": "transformation (n)",
+    "definition": "sự biến đổi",
+    "transcription": "/ˌtræns.fɚˈmeɪ.ʃən/"
+  },
+  {
+    "id": 973,
+    "word": "transit (n)",
+    "definition": "vận chuyển",
+    "transcription": "/ˈtræn.zɪt/"
+  },
+  {
+    "id": 974,
+    "word": "transportation (n)",
+    "definition": "sự vận chuyển",
+    "transcription": "/ˌtræn.spɚˈteɪ.ʃən/"
+  },
+  {
+    "id": 975,
+    "word": "trend (n)",
+    "definition": "xu hướng",
+    "transcription": "/trend/"
+  },
+  {
+    "id": 976,
+    "word": "trial (n)",
+    "definition": "thử nghiệm",
+    "transcription": "/traɪəl/"
+  },
+  {
+    "id": 977,
+    "word": "triumph (n)",
+    "definition": "chiến thắng",
+    "transcription": "/ˈtraɪ.əmf/"
+  },
+  {
+    "id": 978,
+    "word": "trust (v)",
+    "definition": "tin, tin tưởng",
+    "transcription": "/trʌst/"
+  },
+  {
+    "id": 979,
+    "word": "turnover (n)",
+    "definition": "doanh số, doanh thu",
+    "transcription": "/ˈtɝːnˌoʊ.vɚ/"
+  },
+  {
+    "id": 980,
+    "word": "unconditional (adj)",
+    "definition": "vô điều kiện",
+    "transcription": "/ˌʌn.kənˈdɪʃ.ən.əl/"
+  },
+  {
+    "id": 981,
+    "word": "understand (v)",
+    "definition": "hiểu, nắm bắt được",
+    "transcription": "/ˌʌn.dɚˈstænd/"
+  },
+  {
+    "id": 982,
+    "word": "unfavorable (adj)",
+    "definition": "không thuận lợi",
+    "transcription": "/ʌnˈfeɪ.vər.ə.bəl/"
+  },
+  {
+    "id": 983,
+    "word": "unfortunately (adj)",
+    "definition": "không may mắn",
+    "transcription": "/ʌnˈfɔːr.tʃən.ət.li/"
+  },
+  {
+    "id": 984,
+    "word": "uniform (n)",
+    "definition": "đồng phục",
+    "transcription": "/ˈjuː.nə.fɔːrm/"
+  },
+  {
+    "id": 985,
+    "word": "unspoiled (adj)",
+    "definition": "hoang sơ",
+    "transcription": "/ʌnˈspɔɪld/"
+  },
+  {
+    "id": 986,
+    "word": "unwrap (v)",
+    "definition": "bóc, mở",
+    "transcription": "/ʌnˈræp/"
+  },
+  {
+    "id": 987,
+    "word": "upcoming (adj)",
+    "definition": "sắp xảy ra",
+    "transcription": "/ˈʌpˌkʌm.ɪŋ/"
+  },
+  {
+    "id": 988,
+    "word": "update (v)",
+    "definition": "nâng cấp",
+    "transcription": "/ʌpˈdeɪt/"
+  },
+  {
+    "id": 989,
+    "word": "upgrade (v)",
+    "definition": "nâng cấp",
+    "transcription": "/ʌpˈɡreɪd/"
+  },
+  {
+    "id": 990,
+    "word": "upset (v, adj)",
+    "definition": "buồn bã, lo lắng",
+    "transcription": "/ʌpˈset/"
+  },
+  {
+    "id": 991,
+    "word": "upstairs (n)",
+    "definition": "tầng trên",
+    "transcription": "/ʌpˈsterz/"
+  },
+  {
+    "id": 992,
+    "word": "utility bill (n)",
+    "definition": "hóa đơn điện nước",
+    "transcription": "/juːˈtɪl.ə.t̬i/ /bɪl/"
+  },
+  {
+    "id": 993,
+    "word": "vacancy (n)",
+    "definition": "vị trí bỏ trống",
+    "transcription": "/ˈveɪ.kən.si/"
+  },
+  {
+    "id": 994,
+    "word": "vacant (v)",
+    "definition": "bỏ trống",
+    "transcription": "/ˈveɪ.kənt/"
+  },
+  {
+    "id": 995,
+    "word": "vacation (n)",
+    "definition": "kì nghỉ",
+    "transcription": "/veɪˈkeɪ.ʃən/"
+  },
+  {
+    "id": 996,
+    "word": "vaccination (n)",
+    "definition": "tiêm chủng",
+    "transcription": "/ˌvæk.səˈneɪ.ʃən/"
+  },
+  {
+    "id": 997,
+    "word": "valuables (n)",
+    "definition": "vật có giá trị",
+    "transcription": "/ˈvæl.jə.bəlz/"
+  },
+  {
+    "id": 998,
+    "word": "varied (adj)",
+    "definition": "đa dạng",
+    "transcription": "/ˈver.ɪd/"
+  },
+  {
+    "id": 999,
+    "word": "variety (n)",
+    "definition": "sự đa dạng",
+    "transcription": "/vəˈraɪ.ə.t̬i/"
+  },
+  {
+    "id": 1000,
+    "word": "various (adj)",
+    "definition": "đa dạng",
+    "transcription": "/ˈver.i.əs/"
+  },
+  {
+    "id": 1001,
+    "word": "vendor (n)",
+    "definition": "người bán",
+    "transcription": "/ˈven.dɚ/"
+  },
+  {
+    "id": 1002,
+    "word": "venture (n)",
+    "definition": "liên doanh",
+    "transcription": "/ˈven.tʃɚ/"
+  },
+  {
+    "id": 1003,
+    "word": "venue (n)",
+    "definition": "địa điểm",
+    "transcription": "/ˈven.juː/"
+  },
+  {
+    "id": 1004,
+    "word": "virus (n)",
+    "definition": "virus",
+    "transcription": "/ˈvaɪ.rəs/"
+  },
+  {
+    "id": 1005,
+    "word": "vital (adj)",
+    "definition": "thiết yếu",
+    "transcription": "/ˈvaɪ.t̬əl/"
+  },
+  {
+    "id": 1006,
+    "word": "vivid (adj)",
+    "definition": "chói sáng, rực rỡ, sống động",
+    "transcription": "/ˈvɪv.ɪd/"
+  },
+  {
+    "id": 1007,
+    "word": "wage (n)",
+    "definition": "tiền công",
+    "transcription": "/weɪdʒ/"
+  },
+  {
+    "id": 1008,
+    "word": "walkway (n)",
+    "definition": "lối đi",
+    "transcription": "/ˈwɑː.kweɪ/"
+  },
+  {
+    "id": 1009,
+    "word": "warehouse (n)",
+    "definition": "kho hàng",
+    "transcription": "/ˈwer.haʊs/"
+  },
+  {
+    "id": 1010,
+    "word": "warn (v)",
+    "definition": "cảnh báo",
+    "transcription": "/wɔːrn/"
+  },
+  {
+    "id": 1011,
+    "word": "warning (n)",
+    "definition": "sự cảnh báo",
+    "transcription": "/ˈwɔːr.nɪŋ/"
+  },
+  {
+    "id": 1012,
+    "word": "warrant (v)",
+    "definition": "bảo đảm",
+    "transcription": "/ˈwɔːr.ənt/"
+  },
+  {
+    "id": 1013,
+    "word": "warranty (n)",
+    "definition": "sự bảo đảm",
+    "transcription": "/ˈwɔːr.ən.t̬i/"
+  },
+  {
+    "id": 1014,
+    "word": "wastage (adj)",
+    "definition": "lãng phí",
+    "transcription": "/ˈweɪ.stɪdʒ/"
+  },
+  {
+    "id": 1015,
+    "word": "waterproof (adj)",
+    "definition": "chống nước",
+    "transcription": "/ˈwɑː.t̬ɚ.pruːf/"
+  },
+  {
+    "id": 1016,
+    "word": "wealth (adj)",
+    "definition": "giàu có",
+    "transcription": "/welθ/"
+  },
+  {
+    "id": 1017,
+    "word": "website (n)",
+    "definition": "trang web",
+    "transcription": "/ˈweb.saɪt/"
+  },
+  {
+    "id": 1018,
+    "word": "weight (n)",
+    "definition": "cân nặng",
+    "transcription": "/weɪt/"
+  },
+  {
+    "id": 1019,
+    "word": "welfare (n)",
+    "definition": "phúc lợi",
+    "transcription": "/ˈwel.fer/"
+  },
+  {
+    "id": 1020,
+    "word": "wholesale (v)",
+    "definition": "bán sỉ, bán buôn",
+    "transcription": "/ˈhoʊl.seɪl/"
+  },
+  {
+    "id": 1021,
+    "word": "win (v)",
+    "definition": "thắng, chiến thắng",
+    "transcription": "/wɪn/"
+  },
+  {
+    "id": 1022,
+    "word": "withdraw (v)",
+    "definition": "rút",
+    "transcription": "/wɪðˈdrɑː/"
+  },
+  {
+    "id": 1023,
+    "word": "withdrawal (n)",
+    "definition": "sự rút ra (tiền)",
+    "transcription": "/wɪðˈdrɑː.əl/"
+  },
+  {
+    "id": 1024,
+    "word": "workplace (n)",
+    "definition": "nơi làm việc",
+    "transcription": "/ˈwɝːk.pleɪs/"
+  },
+  {
+    "id": 1025,
+    "word": "workshop (n)",
+    "definition": "hội thảo",
+    "transcription": "/ˈwɝːk.ʃɑːp/"
+  },
+  {
+    "id": 1026,
+    "word": "worth (adj)",
+    "definition": "giá trị",
+    "transcription": "/wɝːθ/"
+  },
+  {
+    "id": 1027,
+    "word": "worthless (adj)",
+    "definition": "không có giá trị, vô giá trị",
+    "transcription": "/ˈwɝːθ.ləs/"
+  },
+  {
+    "id": 1028,
+    "word": "wrap (v)",
+    "definition": "gói, bọc lại",
+    "transcription": "/ræp/"
+  },
+  {
+    "id": 1029,
+    "word": "write (v)",
+    "definition": "viết, sáng tác",
+    "transcription": "/raɪt/"
+  },
+  {
+    "id": 1030,
+    "word": "yearly (adv)",
+    "definition": "hằng năm",
+    "transcription": "/ˈjɪr.li/"
+  },
+  {
+    "id": 1031,
+    "word": "yield (v)",
+    "definition": "sản xuất, cung cấp",
+    "transcription": "/jiːld/"
+  },
+  {
+    "id": 1032,
+    "word": "youth (n)",
+    "definition": "tuổi trẻ, thời thanh xuân",
+    "transcription": "/juːθ/"
+  },
+  {
+    "id": 1033,
+    "word": "zero (n)",
+    "definition": "số 0",
+    "transcription": "/ˈzɪr.oʊ/"
+  },
+  {
+    "id": 1034,
+    "word": "zone (n)",
+    "definition": "vùng, khu vực",
+    "transcription": "/zoʊn/"
+  }
+]

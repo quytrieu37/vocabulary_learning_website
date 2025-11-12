@@ -1,0 +1,164 @@
+import React, { useState, useEffect } from 'react';
+import './index.css'; // Assuming global styles / Tailwind entry point
+
+// Placeholder for Flashcard component, to be created in a separate file
+const Flashcard = ({ wordData, isFlipped, onFlip }) => {
+  if (!wordData) {
+    return <div className="text-center p-4">Loading word...</div>;
+  }
+
+  return (
+    <div 
+      className={`w-full max-w-md mx-auto h-64 sm:h-80 border-2 rounded-lg shadow-lg cursor-pointer flex flex-col justify-center items-center p-6 transition-transform duration-700 transform-style-preserve-3d ${isFlipped ? 'rotate-y-180' : ''}`}
+      onClick={onFlip}
+    >
+      {/* Card Content - Front and Back */}
+      <div className={`absolute w-full h-full backface-hidden flex flex-col justify-center items-center ${isFlipped ? 'opacity-0' : 'opacity-100'}`}>
+        <h3 className="text-2xl sm:text-3xl font-bold text-blue-700">{wordData.word}</h3>
+      </div>
+      <div className={`absolute w-full h-full backface-hidden rotate-y-180 flex flex-col justify-center items-center text-center p-4 overflow-auto ${isFlipped ? 'opacity-100' : 'opacity-0'}`}>
+        <p className="text-sm sm:text-base mb-2 text-gray-700">
+          <strong>Definition:</strong> {wordData.definition}
+        </p>
+        <p className="text-sm sm:text-base text-purple-700">
+          <strong>Transcription:</strong> {wordData.transcription}
+        </p>
+      </div>
+    </div>
+  );
+};
+
+function App() {
+  const [vocabulary, setVocabulary] = useState([]);
+  const [currentIndex, setCurrentIndex] = useState(0);
+  const [isFlipped, setIsFlipped] = useState(false);
+  const [isLoading, setIsLoading] = useState(true);
+  const [error, setError] = useState(null);
+
+  useEffect(() => {
+    fetch('/toeic_vocabulary_data.json') // Assuming the JSON is in the public folder
+      .then(response => {
+        if (!response.ok) {
+          throw new Error(`HTTP error! status: ${response.status}`);
+        }
+        return response.json();
+      })
+      .then(data => {
+        if (Array.isArray(data) && data.length > 0) {
+            // Filter out entries with missing essential data if any slipped through processing
+            const validData = data.filter(item => item.word && item.definition && item.transcription);
+            if (validData.length === 0) {
+                throw new Error("No valid vocabulary data found after filtering.");
+            }
+            setVocabulary(validData);
+        } else {
+            throw new Error("Vocabulary data is empty or not in expected format.");
+        }
+        setIsLoading(false);
+      })
+      .catch(err => {
+        console.error("Failed to load vocabulary data:", err);
+        setError(err.message);
+        setIsLoading(false);
+      });
+  }, []);
+
+  const handleNext = () => {
+    setIsFlipped(false); // Reset flip state on new card
+    setCurrentIndex((prevIndex) => (prevIndex + 1) % vocabulary.length);
+  };
+
+  const handlePrevious = () => {
+    setIsFlipped(false);
+    setCurrentIndex((prevIndex) => (prevIndex - 1 + vocabulary.length) % vocabulary.length);
+  };
+
+  const handleFlip = () => {
+    setIsFlipped(!isFlipped);
+  };
+  
+  const handleShuffle = () => {
+    if (vocabulary.length > 0) {
+        const shuffledVocabulary = [...vocabulary].sort(() => Math.random() - 0.5);
+        setVocabulary(shuffledVocabulary);
+        setCurrentIndex(0);
+        setIsFlipped(false);
+        console.log("Vocabulary shuffled.");
+    }
+  };
+
+  if (isLoading) {
+    return <div className="min-h-screen flex justify-center items-center text-xl">Loading vocabulary...</div>;
+  }
+
+  if (error) {
+    return <div className="min-h-screen flex flex-col justify-center items-center text-red-500 p-4">
+        <h2 class="text-2xl mb-4">Error loading vocabulary data</h2>
+        <p>{error}</p>
+        <p>Please ensure 'toeic_vocabulary_data.json' is in the 'public' folder of the React app and is correctly formatted.</p>
+    </div>;
+  }
+
+  if (vocabulary.length === 0) {
+    return <div className="min-h-screen flex justify-center items-center text-xl">No vocabulary data available.</div>;
+  }
+
+  const currentWordData = vocabulary[currentIndex];
+
+  return (
+    <div className="min-h-screen bg-gray-100 text-gray-800 font-sans flex flex-col items-center justify-center p-4">
+      <header className="my-6 sm:my-8">
+        <h1 className="text-3xl sm:text-4xl font-bold text-center text-blue-600">TOEIC Vocabulary Flashcards</h1>
+      </header>
+      
+      <main className="w-full max-w-xl flex flex-col items-center">
+        <div className="mb-6 sm:mb-8 w-full perspective-1000">
+          {currentWordData ? (
+            <Flashcard 
+              wordData={currentWordData} 
+              isFlipped={isFlipped} 
+              onFlip={handleFlip} 
+            />
+          ) : (
+            <div className="text-center p-4">No word to display.</div>
+          )}
+        </div>
+
+        <div className="flex justify-around w-full max-w-xs sm:max-w-sm mb-4">
+          <button 
+            onClick={handlePrevious} 
+            disabled={vocabulary.length <= 1}
+            className="px-4 py-2 sm:px-6 sm:py-3 bg-blue-500 hover:bg-blue-700 text-white font-semibold rounded-lg shadow-md disabled:opacity-50 transition-colors duration-150"
+          >
+            Previous
+          </button>
+          <button 
+            onClick={handleNext} 
+            disabled={vocabulary.length <= 1}
+            className="px-4 py-2 sm:px-6 sm:py-3 bg-blue-500 hover:bg-blue-700 text-white font-semibold rounded-lg shadow-md disabled:opacity-50 transition-colors duration-150"
+          >
+            Next
+          </button>
+        </div>
+        <button 
+            onClick={handleShuffle} 
+            disabled={vocabulary.length <= 1}
+            className="px-4 py-2 sm:px-6 sm:py-3 bg-green-500 hover:bg-green-700 text-white font-semibold rounded-lg shadow-md disabled:opacity-50 transition-colors duration-150 mb-8"
+          >
+            Shuffle Deck
+        </button>
+        
+        <p className="text-sm text-gray-600">
+          Card {currentIndex + 1} of {vocabulary.length}
+        </p>
+      </main>
+
+      <footer className="text-center mt-auto py-4">
+        <p className="text-xs text-gray-500">&copy; {new Date().getFullYear()} Manus AI Learning Tools</p>
+      </footer>
+    </div>
+  );
+}
+
+export default App;
+
